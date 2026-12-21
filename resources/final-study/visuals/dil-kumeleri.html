@@ -1,0 +1,32 @@
+<!doctype html><html lang="tr"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CSE 435 · dil-kumeleri</title><style>body{--foreground:CanvasText;--viz-series-1:#164e91;font:16px system-ui;max-width:740px;margin:20px auto;padding:10px}</style><div id="dil-kumeleri">
+<style>
+#dil-kumeleri{color:var(--foreground);text-align:center;line-height:1.45}
+#dil-kumeleri section{border:1.6px solid color-mix(in srgb,var(--foreground) 52%,transparent);border-radius:36px;padding:10px clamp(6px,2.6vw,22px) 14px;margin-top:9px}
+#dil-kumeleri strong{display:block;font-size:16px}
+#dil-kumeleri .known{border:2px solid var(--viz-series-1);background:color-mix(in srgb,var(--viz-series-1) 6%,transparent)}
+#dil-kumeleri .open{border-style:dashed}
+#dil-kumeleri small{display:block;font-size:13px}
+#dil-kumeleri .legend{margin:12px auto}
+</style>
+<section><strong>Tüm diller</strong>
+<small>Recognizable dışında · HALT’ın tümleyeni</small>
+<section><strong>Turing-recognizable</strong>
+<small>Recognizer · Üye olmayan girdide durmayabilir</small>
+<small>Decidable dışında · HALT, A<sub>TM</sub></small>
+<section class="known"><strong>Decidable</strong>
+<small>Decider · Her girdide durur</small>
+<section><strong>NP</strong>
+<small>Polinom zamanda doğrulama · SAT</small>
+<section class="open"><strong>P</strong>
+<small>Polinom zamanda karar verme</small>
+<small>CFL dışında · 0ⁿ1ⁿ2ⁿ</small>
+<section class="known"><strong>Context-free (CFL)</strong>
+<small>CFG · PDA</small>
+<small>Regular dışında · 0ⁿ1ⁿ</small>
+<section class="known"><strong>Regular</strong>
+<small>DFA · NFA · GNFA · Regex</small>
+<small>Örnek · 01 ile bitenler</small>
+</section></section></section></section></section></section></section>
+<small class="legend">Kesik çizgi · P ⊆ NP kesin, P = NP açık soru.<br>Undecidable · Decidable sınırının dışındaki tüm diller.</small>
+</div>
+</html>

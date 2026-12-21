@@ -1,0 +1,87 @@
+<!doctype html><html lang="tr"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CSE 435 · dfa-hiyerarsi</title><style>body{--foreground:CanvasText;--viz-series-1:#164e91;font:16px system-ui;max-width:740px;margin:20px auto;padding:10px}</style><div id="dfa-hiyerarsi" lang="tr">
+<style>
+#dfa-hiyerarsi{--ink:var(--foreground,CanvasText);--paper:var(--background,Canvas);--line:color-mix(in srgb,var(--ink) 32%,var(--paper));--wash:color-mix(in srgb,var(--ink) 6%,var(--paper));color:var(--ink);font:15px/1.4 system-ui;max-width:680px;margin:auto;text-align:center;container-type:inline-size}
+#dfa-hiyerarsi *{box-sizing:border-box}
+#dfa-hiyerarsi .entry{display:flex;align-items:center;justify-content:center;gap:12px;margin:6px auto 0;width:fit-content;padding:8px 17px;border:1px solid var(--line);border-radius:10px;text-align:left}
+#dfa-hiyerarsi .tag{font:600 13px system-ui;letter-spacing:.03em}
+#dfa-hiyerarsi .symbol{font:italic 28px Georgia,serif}
+#dfa-hiyerarsi .arrow{font-size:25px;line-height:31px}
+#dfa-hiyerarsi .outer{border:2px solid var(--ink);padding:14px clamp(8px,3cqw,24px);border-radius:18px}
+#dfa-hiyerarsi .mark{display:inline-grid;place-items:center;background:var(--ink);color:var(--paper);border-radius:8px;width:39px;height:39px;font:italic 26px Georgia,serif;flex-shrink:0}
+#dfa-hiyerarsi .head{display:flex;align-items:center;text-align:left;gap:12px}
+#dfa-hiyerarsi .ticket{display:inline-flex;align-items:center;gap:10px;margin-top:16px;padding:7px 16px;border-radius:8px;background:var(--wash)}
+#dfa-hiyerarsi .word{font:600 22px monospace;letter-spacing:3px}
+#dfa-hiyerarsi .fork{display:block;width:100%;height:31px}
+#dfa-hiyerarsi .checks{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#dfa-hiyerarsi .check{border:1.5px solid var(--line);border-radius:12px;padding:10px 3px;display:grid;grid-template-rows:auto 1fr auto;gap:5px;align-items:center}
+#dfa-hiyerarsi .fn{font:600 18px monospace}
+#dfa-hiyerarsi .reply{font-weight:600;padding-top:5px;border-top:1px solid var(--line);margin:0 6px}
+#dfa-hiyerarsi .active{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink);background:var(--wash)}
+#dfa-hiyerarsi .pending{border-style:dashed}
+#dfa-hiyerarsi .answer{padding:10px 6px;border-radius:9px;border:1px solid var(--line)}
+#dfa-hiyerarsi .caption{min-height:3.5em;display:grid;align-content:center;font-weight:500;padding:7px 0;text-wrap:balance}
+#dfa-hiyerarsi .bar{display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap}
+#dfa-hiyerarsi .dots{display:flex;gap:5px}
+#dfa-hiyerarsi .dots i{width:7px;height:7px;border-radius:8px;background:var(--line)}
+#dfa-hiyerarsi .dots i.now{width:18px;background:var(--ink)}
+@container(max-width:450px){#dfa-hiyerarsi .checks{gap:7px}#dfa-hiyerarsi .check,#dfa-hiyerarsi .entry,#dfa-hiyerarsi .head{font-size:13px}#dfa-hiyerarsi .fn{font-size:16px}#dfa-hiyerarsi .bar{gap:9px}#dfa-hiyerarsi .caption{font-size:14px;min-height:4.3em}}
+@media(prefers-reduced-motion:no-preference){#dfa-hiyerarsi .active{animation:dflow .32s ease-out}@keyframes dflow{from{transform:translateY(-5px)}to{transform:translateY(0)}}}
+</style>
+<div class="entry"><span class="symbol">⟨D⟩</span><div><b>M’nin input’u · DFA tanımı</b><br>Örnek D yalnız 00, 11 ve 001’i kabul eder.</div></div>
+<div class="arrow">↓</div>
+<div class="outer">
+<div class="head"><span class="mark">M</span><div><b>Bu D kutuya girer mi?</b><br>Uçları farklı en az bir string kabul ediyor mu?</div></div>
+<div class="ticket"><span>M’nin denediği string</span><span class="word">—</span></div>
+<svg class="fork" aria-hidden="true"><svg width="50%" height="31" x="25%" viewBox="0 0 200 31" preserveAspectRatio="none" overflow="visible"><path d="M100 0V12H0V29m-4 -6 4 6 4 -6M100 12H200V29m-4 -6 4 6 4 -6" fill="none" stroke="currentColor" stroke-width="1.5" vector-effect="non-scaling-stroke"/></svg></svg>
+<div class="checks">
+<div class="check"><div class="fn"></div><div>D bu string’i kabul ediyor mu?</div><div class="reply"></div></div>
+<div class="check"><div class="fn"></div><div>İlk ve son bit farklı mı?</div><div class="reply"></div></div>
+</div>
+<div class="arrow">↓</div>
+<div class="answer"><b>M’nin kararı</b>　<span></span></div>
+</div>
+<div class="caption" aria-live="polite"></div>
+<div class="bar"><button type="button" class="btn">← Geri</button><div class="dots" aria-hidden="true"></div><button type="button" class="btn btn-primary">İleri →</button></div>
+<script>
+(()=>{
+const root=document.getElementById('dfa-hiyerarsi')
+const find=s=>root.querySelector(s)
+const [back,next]=root.querySelectorAll('button')
+const panes=[find('.entry'),find('.ticket'),...root.querySelectorAll('.check'),find('.answer')]
+const steps=[
+[0,'','M’ye D’nin kuralları verildi. Henüz hiçbir string denenmedi.'],
+[1,'00','M bir aday seçti. Aynı 00 iki kontrole gidiyor.'],
+[2,'00','D, 00’ı kabul etti. M henüz karar vermedi.'],
+[3,'00','H uçları kontrol etti. İkisi de 0. Bu aday elendi, arama sürüyor.'],
+[1,'001','D aynı kaldı. M bu kez 001’i deniyor.'],
+[2,'001','D, 001’i kabul etti. Sırada uçları kontrol etmek var.'],
+[3,'001','İlk bit 0, son bit 1. Aynı string iki koşulu da sağladı.'],
+[4,'001','D’nin kabul ettiği 001, M’nin D’yi kutuya alması için yeterli.']]
+let i=0
+function draw(){
+ const [focus,w,msg]=steps[i]
+ panes.forEach((p,j)=>{p.classList.toggle('active',j===focus);p.classList.toggle('pending',j>focus)})
+ find('.word').textContent=w||'—'
+ const yes=['00','11','001'].includes(w)
+ const diff=w&&w[0]!==w[w.length-1]
+ for(const [j,name] of ['D','H'].entries()){
+ const el=panes[2+j]
+ el.querySelector('.fn').textContent=name+'('+(w||'w')+')'
+ el.querySelector('.reply').textContent=focus<2+j?'Bekliyor':j===0?(yes?'✓ Accept':'× Reject'):(diff?'✓ 0 ≠ 1 · Evet':'× 0 = 0 · Hayır')
+ }
+ find('.answer span').textContent=focus===4?'✓ Accept · ⟨D⟩ kutuda':focus===3&&!diff?'Arama sürüyor':'Henüz yok'
+ find('.caption').textContent=msg
+ find('.dots').innerHTML=steps.map((_,n)=>n===i?'<i class="now"></i>':'<i></i>').join('')
+ back.disabled=i===0
+ next.textContent=i===7?'Baştan ↺':'İleri →'
+}
+function restore(state){const n=state?.privateContent?.step;i=Number.isInteger(n)&&steps[n]?n:0;draw()}
+function go(n){i=n;draw();window.openai?.setWidgetState?.({privateContent:{step:i},modelContent:{step:i+1,example:steps[i][1]}})?.catch(()=>{})}
+back.onclick=()=>go(Math.max(0,i-1))
+next.onclick=()=>go((i+1)%steps.length)
+restore(window.openai?.widgetState)
+window.addEventListener('openai:set_globals',e=>{if(e.detail?.globals?.widgetState)restore(e.detail.globals.widgetState)})
+})()
+</script>
+</div>
+</html>
