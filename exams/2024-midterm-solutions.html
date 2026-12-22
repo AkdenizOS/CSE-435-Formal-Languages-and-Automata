@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>CSE 435 — Midterm 2024 — Answer Key</title>
+<style>
+  :root {
+    --wm-a: rgba(0,99,170,0.09);    /* AkdenizOS sea blue #0063AA */
+    --wm-b: rgba(244,117,36,0.12);  /* AkdenizOS orange  #F47524 */
+    --notice: #b00;
+    --sol-bar: #1a5;
+    --sol-bg: #f4fbf6;
+  }
+  @page {
+    size: A4;
+    margin: 16mm 16mm 18mm 16mm;
+    @bottom-center { content: "CSE 435 · Midterm · Fall 2024 — Answer Key · Page " counter(page) " of " counter(pages); font: 9pt "Times New Roman", serif; color: #555; }
+  }
+  * { box-sizing: border-box; }
+  body { font: 10.5pt/1.4 "Times New Roman", Times, serif; color: #000; margin: 0; }
+  .watermark { position: fixed; top: 42%; left: -20%; right: -20%; white-space: nowrap; text-align: center; font: bold 54pt Arial, sans-serif; transform: rotate(-30deg); z-index: 1000; pointer-events: none; letter-spacing: 4px; }
+  .watermark .wa { color: var(--wm-a); }
+  .watermark .wb { color: var(--wm-b); }
+  header { border-bottom: 2px solid #000; padding-bottom: 6px; text-align: center; }
+  header .u { font-size: 13pt; font-weight: bold; }
+  header .c { font-size: 12pt; font-weight: bold; margin-top: 2px; }
+  header .k { font: bold 11pt Arial, sans-serif; color: var(--notice); margin-top: 4px; letter-spacing: 1px; }
+  .notice { margin: 8px 0; padding: 5px 8px; border: 1.5px dashed var(--notice); color: var(--notice); font: bold 9.5pt Arial, sans-serif; text-align: center; }
+  h2 { font-size: 12pt; margin: 14px 0 4px; border-bottom: 1px solid #000; padding-bottom: 2px; display: flex; justify-content: space-between; break-after: avoid; }
+  h2 .pts { font-weight: normal; font-style: italic; }
+  p { margin: 3px 0; }
+  /* Parts and solution boxes may split across pages — forcing them whole leaves half-empty pages. */
+  .part { margin: 8px 0 2px; }
+  .part > b:first-child { display: inline-block; width: 24px; }
+  .sol { margin: 2px 0 4px 24px; padding: 4px 8px; border-left: 3px solid var(--sol-bar); background: var(--sol-bg); }
+  .sol .final { font-weight: bold; }
+  .math { font-family: "Cambria Math", "STIX Two Math", "Times New Roman", serif; white-space: nowrap; }
+  .stack { margin: 2px 0 2px 20px; font-family: "Cambria Math", "Times New Roman", serif; line-height: 1.45; border-collapse: collapse; }
+  .stack td { padding: 0 6px; }
+  /* Worked tables (tableaux, DP tables, traces). Tables alone stay unbroken. */
+  table.tab { border-collapse: collapse; margin: 4px 0 6px; font-size: 10pt; break-inside: avoid; }
+  .tab th, .tab td { border: 1px solid #000; padding: 1px 8px; text-align: center; }
+  .tab th { background: #eee; }
+  .tab tr.z td { border-top: 2px solid #000; background: #f7f7f7; }     /* summary/objective row */
+  .tab td.pv { font-weight: bold; outline: 2px solid #b00; outline-offset: -3px; } /* highlighted cell */
+  .tab td.rhs { border-left: 2px solid #000; }                          /* separator column */
+  .cap { font-size: 9.5pt; font-style: italic; margin-top: 6px; }
+  .note { font-size: 9.5pt; color: #333; font-style: italic; }
+  pre.code { font: 9.5pt/1.35 "JetBrains Mono", Menlo, monospace; background: #fff; border: 1px solid #ccc; padding: 6px 8px; margin: 4px 0; }
+  .pb { break-before: page; }
+  ol.steps { margin: 2px 0 2px 18px; padding-left: 14px; }
+  ol.steps li { margin: 2px 0; }
+</style>
+</head>
+<body>
+<div class="watermark"><span class="wa">AKDENIZ</span><span class="wb">OS.ORG</span></div>
+
+<header>
+  <div class="u">Akdeniz University · Department of Computer Engineering</div>
+  <div class="c">CSE 435 — Formal Languages and Automata · Midterm, Fall 2024 (15 Nov 2024, 90 min, 100 pts)</div>
+  <div class="k">ANSWER KEY</div>
+</header>
+<div class="notice">Not an official key. Typed by a student from the instructor's (Dr. Murat Ak) worked solutions in the 26 Oct 2026 lecture recording. Every automaton and grammar below was checked by brute force on all short strings.</div>
+
+<p class="note">Notation: ⇒ start state, * accepting state, ∅ no transition (NFA), ε the empty string. Transition labels on PDAs are written <span class="math">input, pop → push</span>.</p>
+
+<!-- ═══ P1 ═══ -->
+<h2><span>P1 — Construct a DFA</span><span class="pts">20 points</span></h2>
+
+<div class="part"><b>(a)</b> {w ∈ {0,1}* | w has an even number of 0s and contains at most two 1s}
+  <div class="sol">
+    <p>The language is an intersection of two simple conditions, so the states are the Cartesian product: <b>parity of 0s</b> (even E / odd O) × <b>number of 1s seen</b> (0, 1, 2), plus one dead state D for "three or more 1s". A 0 moves sideways (flips parity), a 1 moves down (one more 1).</p>
+    <table class="tab">
+      <tr><th>state</th><th>0</th><th>1</th></tr>
+      <tr><td>⇒* E0</td><td>O0</td><td>E1</td></tr>
+      <tr><td>* E1</td><td>O1</td><td>E2</td></tr>
+      <tr><td>* E2</td><td>O2</td><td>D</td></tr>
+      <tr><td>O0</td><td>E0</td><td>O1</td></tr>
+      <tr><td>O1</td><td>E1</td><td>O2</td></tr>
+      <tr><td>O2</td><td>E2</td><td>D</td></tr>
+      <tr><td>D</td><td>D</td><td>D</td></tr>
+    </table>
+    <p class="final">7 states; start E0; accepting E0, E1, E2 (even 0s and at most two 1s).</p>
+    <p class="note">The instructor drew it two ways: (1) a DFA for "even 0s" across the top, a DFA for "at most two 1s" down the side, then the product construction; (2) the grid directly. Both give this picture. Under time pressure, building the two small DFAs and intersecting is the safe route. Final check: every state has exactly one 0-edge and one 1-edge (O2 and E2 send their 1 to D) — "really a DFA indeed".</p>
+  </div>
+</div>
+
+<div class="part"><b>(b)</b> {w ∈ {0,1}* | w is a binary number divisible by 5}
+  <div class="sol">
+    <p>Read the number left to right and keep only its value <b>mod 5</b>. Appending a bit doubles the number and adds the bit:</p>
+    <p class="math" style="margin-left:20px">x0 = 2x,&nbsp;&nbsp;&nbsp; x1 = 2x + 1&nbsp;&nbsp;&nbsp; ⇒&nbsp;&nbsp; r → (2r + b) mod 5</p>
+    <p>A separate start state s is needed because ε is not a number and must be rejected. Leading zeros are accepted (0, 00, 0101 … are multiples of 5).</p>
+    <table class="tab">
+      <tr><th>state</th><th>0</th><th>1</th></tr>
+      <tr><td>⇒ s</td><td>r0</td><td>r1</td></tr>
+      <tr><td>* r0</td><td>r0</td><td>r1</td></tr>
+      <tr><td>r1</td><td>r2</td><td>r3</td></tr>
+      <tr><td>r2</td><td>r4</td><td>r0</td></tr>
+      <tr><td>r3</td><td>r1</td><td>r2</td></tr>
+      <tr><td>r4</td><td>r3</td><td>r4</td></tr>
+    </table>
+    <p class="final">6 states: start s, r0 … r4 (value mod 5); accepting r0 only.</p>
+    <p class="note">Sanity check from the lecture: 8 ≡ 3; append 0 → 16 ≡ 1, append 1 → 17 ≡ 2. The same idea gives "divisible by k" for any k: one start state plus k remainder states.</p>
+  </div>
+</div>
+
+<!-- ═══ P2 ═══ -->
+<h2><span>P2 — Construct an NFA with as few states as possible</span><span class="pts">20 points</span></h2>
+<p class="note">Rule on the paper: fewest states gets full score, every extra state halves the score.</p>
+
+<div class="part"><b>(a)</b> L = {w ∈ {a,b,c}* | |w| ≥ 2 and the last two symbols of w are the same}
+  <div class="sol">
+    <p>Stay in the start state on anything, guess where the last two symbols begin, then read <i>aa</i>, <i>bb</i> or <i>cc</i> into one shared accepting state with no outgoing edges.</p>
+    <table class="tab">
+      <tr><th>state</th><th>a</th><th>b</th><th>c</th></tr>
+      <tr><td>⇒ q0</td><td>{q0, qa}</td><td>{q0, qb}</td><td>{q0, qc}</td></tr>
+      <tr><td>qa</td><td>{f}</td><td>∅</td><td>∅</td></tr>
+      <tr><td>qb</td><td>∅</td><td>{f}</td><td>∅</td></tr>
+      <tr><td>qc</td><td>∅</td><td>∅</td><td>{f}</td></tr>
+      <tr><td>* f</td><td>∅</td><td>∅</td><td>∅</td></tr>
+    </table>
+    <p class="final">5 states. f has no outgoing transitions, so any accepting run must end exactly after the matching pair.</p>
+    <p class="note">The trap: three separate accept states (one for aa, bb, cc) is correct but has 2 extra states → score × 1/4. They must be merged, because all three are "end points" with nothing left to do. Start and accept must differ since |w| ≥ 2.</p>
+  </div>
+</div>
+
+<div class="part"><b>(b)</b> L = {w ∈ {a,c,g,t}* | a and t alternate when c and g are ignored}; e.g. catgatgga, cggc, ε ∈ L, cgatgacact ∉ L
+  <div class="sol">
+    <p>c and g are "free": loop on them in every state. Two states remember which of a/t is allowed next; an ε-move from the start lets the string begin with either a or t.</p>
+    <table class="tab">
+      <tr><th>state</th><th>a</th><th>t</th><th>c, g</th><th>ε</th></tr>
+      <tr><td>⇒ s</td><td>∅</td><td>∅</td><td>∅</td><td>{p, q}</td></tr>
+      <tr><td>* p (next must be a)</td><td>{q}</td><td>∅</td><td>{p}</td><td>∅</td></tr>
+      <tr><td>* q (next must be t)</td><td>∅</td><td>{p}</td><td>{q}</td><td>∅</td></tr>
+    </table>
+    <p class="final">3 states: s —ε→ p, s —ε→ q; p —a→ q, q —t→ p; c, g loop on p and q; p and q accepting.</p>
+    <p class="note">ε, cggc and any c/g-only string are accepted (nothing breaks the alternation — like 0 being divisible by 5). The string may start with t (tatat, tactg ∈ L). Why 3 are necessary (instructor): one state per "next is a", "next is t", and a start that allows both.</p>
+  </div>
+</div>
+
+<!-- ═══ P3 ═══ -->
+<h2><span>P3 — Prove {0<sup>k</sup>1<sup>m</sup>0<sup>n</sup> | k &gt; m &gt; n &gt; 0} is not regular</span><span class="pts">15 points</span></h2>
+<div class="part"><b></b>
+  <div class="sol">
+    <ol class="steps">
+      <li><b>Assume</b> L is regular. Then by the pumping lemma for regular languages ∃ p ∈ ℤ<sup>+</sup> such that ∀ s ∈ L with |s| ≥ p, s can be split into 3 pieces s = xyz such that all of the following hold:
+        1. ∀ i ≥ 0, xy<sup>i</sup>z ∈ L &nbsp; 2. |y| &gt; 0 &nbsp; 3. |xy| ≤ p.</li>
+      <li><b>Choose</b> s = 0<sup>p+2</sup>1<sup>p+1</sup>0<sup>p</sup>. Then s ∈ L (p+2 &gt; p+1 &gt; p &gt; 0) and |s| ≥ p.</li>
+      <li>By conditions 2 and 3, y = 0<sup>j</sup> with j ≥ 1 lies inside the first block of 0s.</li>
+      <li><b>Pump down</b> (i = 0): s′ = xz = 0<sup>p+2−j</sup>1<sup>p+1</sup>0<sup>p</sup>. Since j ≥ 1, p+2−j ≤ p+1, so k &gt; m fails and s′ ∉ L.</li>
+      <li>This contradicts condition 1. Therefore L is not regular. ∎</li>
+    </ol>
+    <p class="note">Why pump <i>down</i>: pumping up only adds 0s to the first block, which keeps k &gt; m true. The "+2 / +1" margins make s a member while leaving no slack once a single 0 is removed.</p>
+  </div>
+</div>
+
+<!-- ═══ P4 ═══ -->
+<h2><span>P4 — CFG and PDA for {a<sup>k</sup>b<sup>m</sup>c<sup>n</sup> | k, m, n ≥ 0, k ≥ m + n}</span><span class="pts">30 points</span></h2>
+
+<div class="part"><b>(a)</b> CFG <span class="note">(15 pts)</span>
+  <div class="sol">
+    <p>Split the a's into three groups: k = n + m + (extra). Match each c with an a on the outside, each b with an a inside, then allow extra a's.</p>
+    <table class="stack">
+      <tr><td>S</td><td>→</td><td>aSc | B</td><td class="note">one a for every c (outermost)</td></tr>
+      <tr><td>B</td><td>→</td><td>aBb | A</td><td class="note">one a for every b</td></tr>
+      <tr><td>A</td><td>→</td><td>aA | ε</td><td class="note">extra a's (k − m − n ≥ 0)</td></tr>
+    </table>
+    <p class="final">S generates a<sup>n+m+e</sup> b<sup>m</sup> c<sup>n</sup> with e ≥ 0 — exactly the language.</p>
+    <p class="note">Check: S ⇒ aaaBccc ⇒ aaa aa A bb ccc ⇒ … ; and S ⇒ B ⇒ A ⇒ ε gives ε ∈ L (k = m = n = 0).</p>
+  </div>
+</div>
+
+<div class="part"><b>(b)</b> PDA <span class="note">(15 pts)</span>
+  <div class="sol">
+    <p>Push every a; pop one a for every b, then one a for every c; then pop the leftover a's; accept when the bottom marker $ is reached.</p>
+    <table class="tab">
+      <tr><th>from</th><th>transition</th><th>to</th><th>meaning</th></tr>
+      <tr><td>⇒ q1</td><td>ε, ε → $</td><td>q2</td><td>mark stack bottom</td></tr>
+      <tr><td>q2</td><td>a, ε → a</td><td>q2</td><td>push a's</td></tr>
+      <tr><td>q2</td><td>ε, ε → ε</td><td>q3</td><td></td></tr>
+      <tr><td>q3</td><td>b, a → ε</td><td>q3</td><td>pop an a for each b</td></tr>
+      <tr><td>q3</td><td>ε, ε → ε</td><td>q4</td><td></td></tr>
+      <tr><td>q4</td><td>c, a → ε</td><td>q4</td><td>pop an a for each c</td></tr>
+      <tr><td>q4</td><td>ε, ε → ε</td><td>q5</td><td></td></tr>
+      <tr><td>q5</td><td>ε, a → ε</td><td>q5</td><td>pop extra a's</td></tr>
+      <tr><td>q5</td><td>ε, $ → ε</td><td>* q6</td><td>accept</td></tr>
+    </table>
+    <p class="final">6 states q1 … q6, accepting q6. A b or c with no a left on the stack has no move, so k &lt; m + n is rejected.</p>
+  </div>
+</div>
+
+<!-- ═══ P5 ═══ -->
+<h2><span>P5 — Prove L = {0<sup>m</sup>1<sup>n</sup>0<sup>k</sup> | k, m, n ≥ 0, k = mn} is not context-free</span><span class="pts">15 points</span></h2>
+<div class="part"><b></b>
+  <div class="sol">
+    <ol class="steps">
+      <li><b>Assume</b> L is context-free. Then by the pumping lemma for CFLs ∃ p ∈ ℤ<sup>+</sup> such that ∀ s ∈ L with |s| ≥ p, s can be split into 5 pieces s = uvxyz such that all of the following hold:
+        1. ∀ i ≥ 0, uv<sup>i</sup>xy<sup>i</sup>z ∈ L &nbsp; 2. |vy| &gt; 0 &nbsp; 3. |vxy| ≤ p.</li>
+      <li><b>Choose</b> s = 0<sup>p</sup>1<sup>p</sup>0<sup>p²</sup>. Then s ∈ L (p² = p·p) and |s| ≥ p.</li>
+      <li>To keep the multiplication correct after pumping, the only possible split would take v from the 1s and y from the second block of 0s with |y| = p·|v|: pumping then gives 0<sup>p</sup>1<sup>p+(i−1)|v|</sup>0<sup>p²+(i−1)p|v|</sup>, and p·(p+(i−1)|v|) = p² + (i−1)p|v|.</li>
+      <li>By condition 2, |v| and |y| cannot both be 0, so this split needs |v| ≥ 1 and |y| = p|v| ≥ p. Then |vxy| ≥ p + 1 &gt; p, which violates condition 3.</li>
+      <li>Every other split leaves the string out of L after pumping, so no split satisfies all three conditions. This contradicts the lemma; therefore L is not context-free. ∎</li>
+    </ol>
+    <p class="note">Other splits, for a complete answer: if v or y contains two different symbols, pumping up breaks the 0*1*0* order. Otherwise v and y each lie in one block; by |vxy| ≤ p they cannot touch both 0-blocks. (i) The first 0-block and/or the 1-block changes, the last block does not: m·n changes but k does not. (ii) Only the last 0-block changes: k changes, m·n does not. (iii) 1s and last 0s with |y| ≠ p|v|: k ≠ mn for i = 2. In each case uv<sup>2</sup>xy<sup>2</sup>z ∉ L.</p>
+    <p class="note">Instructor's warning: after you choose s you must show that <b>however</b> the split is done, the string eventually leaves the language after some pump-up or pump-down — do not argue only for the split you like.</p>
+  </div>
+</div>
+
+<!-- ═══ Bonus ═══ -->
+<h2 class="pb"><span>Extra (asked in class) — binary divisible by 5, read right to left</span><span class="pts">not on the paper</span></h2>
+<div class="part"><b></b>
+  <div class="sol">
+    <p>Reading least-significant bit first, bit i adds b·2<sup>i</sup>. Powers of 2 mod 5 cycle with period 4: 1, 2, 4, 3, 1, … So a state is (value mod 5, position mod 4): 5 × 4 = 20 states, start (0, 0), accept value 0.</p>
+    <p>The instructor drew this 20-state grid and asked whether it can be minimized. It can: each bit acts as a permutation of the remainders (2 is invertible mod 5), so the left-to-right DFA can be reversed edge by edge and stays deterministic:</p>
+    <p class="math" style="margin-left:20px">r → 3(r − b) mod 5&nbsp;&nbsp;&nbsp; (3 = 2<sup>−1</sup> mod 5)</p>
+    <p class="final">Minimal DFA: 6 states — a start state s plus r0 … r4, accept r0 (s: 0 → r0, 1 → r2). Checked by partition refinement on the 20-state DFA.</p>
+  </div>
+</div>
+</body>
+</html>

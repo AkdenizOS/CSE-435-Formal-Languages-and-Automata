@@ -50,7 +50,7 @@ README.md        This page
 course-info.md   Syllabus summary, resource map (Sipser page offsets), glossary
 weeks/NN-*.md    One file per week: the shared plan on top, everyone's notes below
 exams/           Past papers 2019-2024, pattern analysis, midterm and final prep
-resources/       Syllabus PDF, books/
+resources/       Syllabus PDF, books/, 2026-2027-fall/ (the instructor's board notes from that term)
 ```
 
 ## Taking notes
@@ -85,4 +85,4 @@ shared plan — which is the point.
 
 | Term | Instructor | Schedule | Midterm | Final | Notes |
 |------|-----------|----------|---------|-------|-------|
-| Fall 2026-2027 | Dr. Öğr. Üyesi Murat Ak | TBD | TBD | TBD | Efe — in every week file |
+| Fall 2026-2027 | Dr. Öğr. Üyesi Murat Ak | Mondays 09:30–12:20, D206 | TBD | TBD | Board notes in [resources/2026-2027-fall/](resources/2026-2027-fall/); Efe — in every week file |

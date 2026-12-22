@@ -22,6 +22,8 @@
 - [Sipser — Ch. 1.1 (finite automata)](../resources/books/sipser-introduction-to-the-theory-of-computation-3e.pdf#page=55)
 - [Sipser — Ch. 1.2 (nondeterminism)](../resources/books/sipser-introduction-to-the-theory-of-computation-3e.pdf#page=71)
 - [Sipser — Ch. 1.3 (regular expressions)](../resources/books/sipser-introduction-to-the-theory-of-computation-3e.pdf#page=87)
+- [Board notes, Sep 21, 2026](../resources/2026-2027-fall/2026-09-21-Note-12-22.pdf) (Fall 2026-2027: languages over {0,1}, first DFAs — even binary numbers, their reversal, "ends with 01", "starts with 10", and both at once)
+- [Board notes, Sep 28, 2026](../resources/2026-2027-fall/2026-09-28-Note-12-17.pdf) (Fall 2026-2027: closure under union by running two DFAs side by side, DFA vs NFA, "third symbol from the end", why `0ⁿ1ⁿ` has no DFA, subsets of NFA states as DFA states, star)
 
 ## Practice
 - [ ] Subset construction on a 3-state NFA by hand
