@@ -1,0 +1,301 @@
+{
+ "lead": "Otomatlar ve diller: etkileşimli dersler, notlar ve 2018'den beri çıkmış sınavlar.",
+ "start": {
+  "title": "İlk dersten başla",
+  "page": "?konu=languages-dfa"
+ },
+ "parts": [
+  {
+   "title": "Regular languages",
+   "note": "DFA, NFA, regular expression ve pumping lemma",
+   "items": [
+    {
+     "slug": "languages-dfa",
+     "title": "Alphabet, string, language ve ilk DFA'lar",
+     "lecture": "Sipser 0.2, 1.1",
+     "min": 59,
+     "desc": "Σ*, ε ve ∅, ilk state diagram, 5-tuple tanımı, L(M), \"neyi hatırlamam lazım?\" yöntemi ve tahtadaki DFA örnekleri.",
+     "tags": [
+      "Sıfırdan",
+      "P1"
+     ]
+    },
+    {
+     "slug": "dfa-design",
+     "title": "DFA tasarım kalıpları: product construction ve mod-k",
+     "lecture": "Sipser 1.1",
+     "min": 61,
+     "desc": "Mod k sayaç, product construction ile A ∩ B ve A ∪ B, divisible-by-k, sağdan sola okuma, minimization ve sınavın P1 kalıpları.",
+     "tags": [
+      "Her vizede",
+      "P1"
+     ]
+    },
+    {
+     "slug": "nfa-subset",
+     "title": "NFA, ε-move ve subset construction",
+     "lecture": "Sipser 1.2",
+     "min": 57,
+     "desc": "Nondeterminism'i kopyalarla düşünmek, guess-and-check tasarımı, ε-closure, subset construction elle ve 2ⁿ patlaması.",
+     "tags": [
+      "Sınav kalıbı"
+     ]
+    },
+    {
+     "slug": "nfa-fewest",
+     "title": "En az state'li NFA",
+     "lecture": "Sipser 1.2",
+     "min": 52,
+     "desc": "P2'nin puanlama kuralı, dead state'siz NFA, son k sembol, state birleştirme ve 2023–2024 P2 soruları adım adım.",
+     "tags": [
+      "Her vizede",
+      "P2"
+     ]
+    },
+    {
+     "slug": "regex-gnfa",
+     "title": "Regular expression ↔ NFA ve GNFA",
+     "lecture": "Sipser 1.3",
+     "min": 57,
+     "desc": "Regex'in formal tanımı ve precedence, regex → NFA, GNFA ve state elimination ile NFA → regex.",
+     "tags": [
+      "2019 vizesi"
+     ]
+    },
+    {
+     "slug": "pumping-regular",
+     "title": "Pumping lemma ile 'regular değildir' ispatı",
+     "lecture": "Sipser 1.4",
+     "min": 60,
+     "desc": "Pigeonhole fikri, Theorem 1.70'in birebir ifadesi, ispat oyunu, kritik s seçimi, pump up ve down, closure ile dolaylı ispat.",
+     "tags": [
+      "Her vizede",
+      "P3"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Context-free languages",
+   "note": "CFG, PDA ve CFL pumping lemma",
+   "items": [
+    {
+     "slug": "cfg",
+     "title": "CFG tasarımı, derivation, ambiguity ve CNF",
+     "lecture": "Sipser 2.1",
+     "min": 60,
+     "desc": "Grammar'ın formal tanımı, leftmost derivation ve parse tree, dıştan içe eşleştirme, aᵏbᵐcⁿ ailesi, ambiguity ve Chomsky normal form.",
+     "tags": [
+      "Her vizede",
+      "P4"
+     ]
+    },
+    {
+     "slug": "pda",
+     "title": "Pushdown automata ve CFG ↔ PDA",
+     "lecture": "Sipser 2.2",
+     "min": 66,
+     "desc": "Stack ile NFA, a,b → c okuma, dip işareti, ortayı tahmin etmek, hocanın \"her faza bir state\" kuralı ve CFG ↔ PDA çevirisi.",
+     "tags": [
+      "Her vizede",
+      "P4"
+     ]
+    },
+    {
+     "slug": "pumping-cfl",
+     "title": "CFL pumping lemma ile 'context-free değildir' ispatı",
+     "lecture": "Sipser 2.3",
+     "min": 65,
+     "desc": "Parse tree'de tekrar eden variable, Theorem 2.34, vxy penceresiyle durum analizi, ww ve palindromlar, 2024 P5 ve closure.",
+     "tags": [
+      "Her vizede",
+      "P5"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tekrar",
+   "note": "Dil sınıflandırma ve vize stratejisi",
+   "items": [
+    {
+     "slug": "midterm-strategy",
+     "title": "Dil sınıflandırma ve vize stratejisi",
+     "lecture": "Part 1",
+     "min": 63,
+     "desc": "Beş soru beş yöntem, 90 dakikalık zaman planı, regular / context-free / ötesi sınıflandırma antrenmanı ve deneme sınavı yönergesi.",
+     "tags": [
+      "Vize öncesi"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Finale hazırlık",
+   "note": "Final çalışma dersi",
+   "items": [
+    {
+     "slug": "final-review",
+     "title": "Final çalışma dersi",
+     "lecture": "Final",
+     "min": 61,
+     "desc": "Dil sınıfını bağlamdan çıkar, makineyi kur veya kanıtı adım adım yaz."
+    }
+   ]
+  },
+  {
+   "title": "Haftalık notlar",
+   "note": "Her haftanın hedefleri, kavramları ve okuma listesi (İngilizce)",
+   "items": [
+    {
+     "title": "1 · Course Overview",
+     "file": "weeks/01-course-overview.md"
+    },
+    {
+     "title": "2 · Mathematical Preliminaries",
+     "file": "weeks/02-mathematical-preliminaries.md"
+    },
+    {
+     "title": "3 · Regular Languages and Finite Automata",
+     "file": "weeks/03-regular-languages-finite-automata.md"
+    },
+    {
+     "title": "4 · Pumping Lemma for Regular Languages",
+     "file": "weeks/04-pumping-lemma-regular.md"
+    },
+    {
+     "title": "5 · Context-Free Languages and Grammars",
+     "file": "weeks/05-context-free-grammars.md"
+    },
+    {
+     "title": "6 · Pushdown Automata",
+     "file": "weeks/06-pushdown-automata.md"
+    },
+    {
+     "title": "7 · Pumping Lemma for Context-Free Languages",
+     "file": "weeks/07-pumping-lemma-cfl.md"
+    },
+    {
+     "title": "8 · Turing Machines",
+     "file": "weeks/08-turing-machines.md"
+    },
+    {
+     "title": "9 · Variants of Turing Machines",
+     "file": "weeks/09-turing-machine-variants.md"
+    },
+    {
+     "title": "10 · Decidability",
+     "file": "weeks/10-decidability.md"
+    },
+    {
+     "title": "11 · Undecidability",
+     "file": "weeks/11-undecidability.md"
+    },
+    {
+     "title": "12 · Reducibility",
+     "file": "weeks/12-reducibility.md"
+    },
+    {
+     "title": "13 · NP and NP-Completeness",
+     "file": "weeks/13-np-completeness.md"
+    },
+    {
+     "title": "14 · Advanced Topics in Complexity",
+     "file": "weeks/14-advanced-complexity.md"
+    }
+   ]
+  },
+  {
+   "title": "Final çalışma seti",
+   "note": "Ders notları, soru seti ve özet kâğıdı",
+   "items": [
+    {
+     "title": "Final ders notları",
+     "file": "resources/final-study/CSE-435-Final-Ders-Notlari.pdf"
+    },
+    {
+     "title": "Çalışma rehberi",
+     "file": "resources/final-study/practice/1_Rehber.pdf"
+    },
+    {
+     "title": "Soru seti",
+     "file": "resources/final-study/practice/2_Soru_Seti.pdf"
+    },
+    {
+     "title": "Özet kâğıdı",
+     "file": "resources/final-study/practice/3_Cheat_Sheet.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Çıkmış sınavlar",
+   "note": "2018'den beri vizeler, finaller ve soru kalıpları",
+   "items": [
+    {
+     "title": "Soru kalıpları ve hazırlık",
+     "file": "exams/README.md"
+    },
+    {
+     "title": "Final 2025 çözümleri",
+     "file": "exams/2025-final-solutions.pdf"
+    },
+    {
+     "title": "Vize 2025 çözümleri",
+     "file": "exams/2025-midterm-solutions.pdf"
+    },
+    {
+     "title": "Vize 2024",
+     "file": "exams/2024-midterm.pdf"
+    },
+    {
+     "title": "Vize 2024 çözümleri",
+     "file": "exams/2024-midterm-solutions-typed.pdf"
+    },
+    {
+     "title": "Vize 2023 çözümleri",
+     "file": "exams/2023-midterm-solutions.pdf"
+    },
+    {
+     "title": "Final 2022",
+     "file": "exams/2022-final.pdf"
+    },
+    {
+     "title": "Vize 2022",
+     "file": "exams/2022-midterm.pdf"
+    },
+    {
+     "title": "Final 2021",
+     "file": "exams/2021-final.pdf"
+    },
+    {
+     "title": "Final 2021 çözümleri",
+     "file": "exams/2021-final-solutions.pdf"
+    },
+    {
+     "title": "Final 2020",
+     "file": "exams/2020-final.pdf"
+    },
+    {
+     "title": "Bütünleme 2020",
+     "file": "exams/2020-makeup.pdf"
+    },
+    {
+     "title": "Vize 2020",
+     "file": "exams/2020-midterm.pdf"
+    },
+    {
+     "title": "Final 2019",
+     "file": "exams/2019-final.pdf"
+    },
+    {
+     "title": "Vize 2019 çözümleri",
+     "file": "exams/2019-midterm-solutions.pdf"
+    },
+    {
+     "title": "Final 2018 çözümleri",
+     "file": "exams/2018-final-solutions.pdf"
+    }
+   ]
+  }
+ ]
+}
