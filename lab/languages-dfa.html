@@ -33,7 +33,7 @@
           <h1>Alphabet, string, language ve ilk DFA'lar</h1>
           <p class="lead">Bu ders sıfırdan başlıyor. Önce dersin üzerinde çalıştığı nesneyi kuracağız: bir alphabet'ten yazılan string'ler ve bu string'lerin kümeleri olan language'lar. Sonra bu language'ları tanıyan en basit makineyi göreceksin: <em>deterministic finite automaton</em> (DFA). Vizede ilk soru (P1, 20 puan) her yıl bir DFA kurdurur. Bu derste o sorunun bütün temelini atıyoruz.</p>
           <p class="src">Not: Hocanın derse getirilmesini istediği basılı handout repoda yok. Konu 21 Eylül tahta notu, Sipser 0.2 ve 1.1 ve hafta 2 notların üzerinden anlatıldı.</p>
-          <!-- Kaynak: resources/2026-2027-fall/2026-09-21-Note-12-22.pdf (2 s. tahta) · weeks/02-mathematical-preliminaries.md "Notes — Efe" (ders notları, closure sorusu, Q1–Q15) · Sipser 3e PDF s.37–38 (Strings and languages), s.45–47 (0.4 Types of proof), s.55–67 (1.1), s.107–108 (Exercises 1.1–1.6), s.118 (Selected solutions 1.1–1.2) · exams/2020-midterm.pdf P1(a) · muratakcs.github.io/cse435 (DFA builder sayfasının "What this page is trying to teach" notları) · exams/README.md 26 Ekim özeti (DFA completeness kontrolü). -->
+          <!-- Kaynak: resources/2026-2027-fall/2026-09-21-Note-12-22.pdf (2 s. tahta) · 2. hafta planı "Notes — Efe" (ders notları, closure sorusu, Q1–Q15) · Sipser 3e PDF s.37–38 (Strings and languages), s.45–47 (0.4 Types of proof), s.55–67 (1.1), s.107–108 (Exercises 1.1–1.6), s.118 (Selected solutions 1.1–1.2) · exams/2020-midterm.pdf P1(a) · muratakcs.github.io/cse435 (DFA builder sayfasının "What this page is trying to teach" notları) · exams/README.md 26 Ekim özeti (DFA completeness kontrolü). -->
         </header>
 
 <article class="lesson">
@@ -76,7 +76,7 @@
       <li>Substring ardışık olmalı. <code>ab</code>, <code>acb</code>'nin substring'i değil: a ile b arasında c var.</li>
     </ul>
   </div>
-  <!-- Kaynak: Sipser 3e PDF s.37–38 · weeks/02 Q1 (Efe doğru cevapladı: 2^n) · 2026-09-21-Note-12-22.pdf s.1 ("String str = ""; str2 = "a";") · weeks/02 ders notu "ALFABE -> LANGUAGE -> VE LANGUAGE UZERINDE YAPTIGIMIZ BIR ISLEM". -->
+  <!-- Kaynak: Sipser 3e PDF s.37–38 · 2. hafta planı Q1 (Efe doğru cevapladı: 2^n) · 2026-09-21-Note-12-22.pdf s.1 ("String str = ""; str2 = "a";") · 2. hafta planı ders notu "ALFABE -> LANGUAGE -> VE LANGUAGE UZERINDE YAPTIGIMIZ BIR ISLEM". -->
   <div class="quiz" id="q-alpha-count">
     <p class="quiz__q">$\Sigma = \{a, b, c\}$. Length'i 3 olan kaç string vardır?</p>
     <button class="quiz__opt">6<span class="why">Bu $3! = 6$, yani her symbol'ün tam bir kez kullanıldığı diziler. String'de symbol tekrar edebilir: <code>aaa</code> da length'i 3 olan bir string.</span></button>
@@ -127,7 +127,7 @@
       <li>Reverse sırayı da çevirir: $(xy)^R = y^R x^R$. $(01\,110)^R = 011\,10$.</li>
     </ul>
   </div>
-  <!-- Kaynak: Sipser 3e PDF s.38 (concatenation, x^k, lexicographic/shortlex, prefix, prefix-free) · weeks/02 Q3 ve açıklaması (Efe "bilemedim" yazmış). -->
+  <!-- Kaynak: Sipser 3e PDF s.38 (concatenation, x^k, lexicographic/shortlex, prefix, prefix-free) · 2. hafta planı Q3 ve açıklaması (Efe "bilemedim" yazmış). -->
   <div class="quiz" id="q-concat-yx">
     <p class="quiz__q">$x = 01$, $y = 110$. $yx$ nedir?</p>
     <button class="quiz__opt">01110<span class="why">Bu $xy$. Concatenation commutative değil: $yx$'te önce $y$ yazılır.</span></button>
@@ -187,7 +187,7 @@
     <p>Hafta 2 notundaki benzetme: $\emptyset$ boş bir kutu, $\{\varepsilon\}$ ise içinde boş bir kağıt olan kutu. Kağıtta bir şey yazmıyor ama kutu boş değil.</p>
     <p>$\Sigma^*$ sonsuz bir küme, ama içinde sonsuz uzunlukta bir string yok. Her elemanı sonlu.</p>
   </div>
-  <!-- Kaynak: Sipser 3e PDF s.38 ("A language is a set of strings") · weeks/02 Q2 (Efe kısmen), Q4 (Efe doğru), Q5 ve açıklamaları (kutu benzetmesi, P(Σ*), countable/uncountable). -->
+  <!-- Kaynak: Sipser 3e PDF s.38 ("A language is a set of strings") · 2. hafta planı Q2 (Efe kısmen), Q4 (Efe doğru), Q5 ve açıklamaları (kutu benzetmesi, P(Σ*), countable/uncountable). -->
   <div class="quiz" id="q-lang-empty">
     <p class="quiz__q">Hangisi doğrudur?</p>
     <button class="quiz__opt">$\emptyset$ ile $\{\varepsilon\}$ aynı language, ikisi de boş.<span class="why">$\{\varepsilon\}$ boş değil, bir elemanı var: empty string. Elemanın length'inin 0 olması kümenin boş olduğu anlamına gelmez.</span></button>
@@ -241,7 +241,7 @@
     </ol>
     <p>$M_1$ şunları da kabul eder: <code>1</code>, <code>01</code>, <code>11</code>, <code>0101010101</code>, <code>100</code>, <code>0100</code>, <code>110000</code>, <code>0101000000</code>. Reddettikleri: <code>0</code>, <code>10</code>, <code>101000</code>.</p>
   </div>
-  <!-- Kaynak: Sipser 3e PDF s.55–58 (Figure 1.1–1.4, kapı tablosu ve izi, M1 ve 1101 izi, kabul/red listesi, Markov chains) · weeks/02 ders notu ("O - Rejected State, OO - Accepted State", "markov chains, transitionlar oklar oluyor") · tahta 21 Eylül "Deterministic Finite Automata" çizimi. -->
+  <!-- Kaynak: Sipser 3e PDF s.55–58 (Figure 1.1–1.4, kapı tablosu ve izi, M1 ve 1101 izi, kabul/red listesi, Markov chains) · 2. hafta planı ders notu ("O - Rejected State, OO - Accepted State", "markov chains, transitionlar oklar oluyor") · tahta 21 Eylül "Deterministic Finite Automata" çizimi. -->
   <h3>Kendin çalıştır: DFA simulator</h3>
   <p>Kutudaki metin makinenin kendisi. Her satır bir transition: <code>q1 0 -&gt; q2</code> "$q_1$'de 0 okununca $q_2$'ye git" demek. <code>start:</code> ve <code>accept:</code> satırları start state'i ve accept state'leri verir, <code>#</code> ile başlayan kısım açıklamadır. Bu biçim hocanın <a href="https://muratakcs.github.io/cse435/dfa.html">DFA builder</a> aracındakiyle aynı. Metni değiştirirsen diagram hemen yeniden çizilir.</p>
   <p class="w-languages-dfa-guess"><b>Önce tahmin et:</b> $M_1$, <code>0100</code>'ü kabul eder mi? <code>101000</code>'ü? Önce kağıtta izle, sonra aşağıda çalıştır.</p>
@@ -279,7 +279,7 @@
       </ul>
       <p>$q_2$ ile $q_3$ arasındaki gidip gelme, son 1'den sonraki 0'ların tek mi çift mi olduğunu tutuyor. Derste söylenen "even/odd until now" state'leri bu fikir. Dördünü de simulator'da çalıştırıp kontrol edebilirsin.</p>
     </div></details>
-    <!-- Kaynak: weeks/02-mathematical-preliminaries.md, Q8 (Efe'nin "Cevabım" satırı boş) ve açıklaması. İzler brute force betiğiyle doğrulandı. -->
+    <!-- Kaynak: 2. hafta planı, Q8 (Efe'nin "Cevabım" satırı boş) ve açıklaması. İzler brute force betiğiyle doğrulandı. -->
   </div>
 </section>
 
@@ -331,7 +331,7 @@
       <li>Start state aynı zamanda accept state olabilir. O zaman $\varepsilon$ kabul edilir (Bölüm 6, $M_3$).</li>
     </ul>
   </div>
-  <!-- Kaynak: Sipser 3e PDF s.58–60 (Def 1.5, dipnotlar, M1'in formal tanımı) · weeks/02 Q9, Q10, Q11 ve açıklamaları · exams/README.md 26 Ekim: "Finish with a completeness check: every DFA state has one edge per symbol" · hocanın sitesi: "Is it really a DFA? … A DFA must be total." -->
+  <!-- Kaynak: Sipser 3e PDF s.58–60 (Def 1.5, dipnotlar, M1'in formal tanımı) · 2. hafta planı Q9, Q10, Q11 ve açıklamaları · exams/README.md 26 Ekim: "Finish with a completeness check: every DFA state has one edge per symbol" · hocanın sitesi: "Is it really a DFA? … A DFA must be total." -->
   <div class="box box--exam" data-exam="sipser-ex1.1"><span class="box__label">Sipser Exercise 1.1 · kitap alıştırması</span>
     <p>"The following are the state diagrams of two DFAs, $M_1$ and $M_2$. Answer the following questions about each of these machines.<br>a. What is the start state?<br>b. What is the set of accept states?<br>c. What sequence of states does the machine go through on input <code>aabb</code>?<br>d. Does the machine accept the string <code>aabb</code>?<br>e. Does the machine accept the string $\varepsilon$?"</p>
     <p class="src">Bu alıştırmanın $M_1$ ve $M_2$'si yukarıdaki $M_1$'den farklı makineler; alphabet $\{a, b\}$. Diagram'lar kitaptaki şekilden yeniden çizildi.</p>
@@ -439,7 +439,7 @@
       <li>$\varepsilon \in L(M) \iff q_0 \in F$. Language $\varepsilon$ içeriyorsa start state accept olmak zorunda; içermiyorsa olmamalı.</li>
     </ul>
   </div>
-  <!-- Kaynak: Sipser 3e PDF s.60–64 (L(M), "accept" vs "recognize", Ex 1.7, 1.9, 1.11, 1.13, 1.15, formal definition of computation, Def 1.16, Ex 1.17) · weeks/02 ders notu ("recognizes language", "DEFINITION 1.16") · weeks/02 Q12. -->
+  <!-- Kaynak: Sipser 3e PDF s.60–64 (L(M), "accept" vs "recognize", Ex 1.7, 1.9, 1.11, 1.13, 1.15, formal definition of computation, Def 1.16, Ex 1.17) · 2. hafta planı ders notu ("recognizes language", "DEFINITION 1.16") · 2. hafta planı Q12. -->
   <div class="quiz" id="q-comp-m2">
     <p class="quiz__q">$M_2$: start $q_1$, $F = \{q_2\}$, 0 her zaman $q_1$'e, 1 her zaman $q_2$'ye götürüyor. $L(M_2)$ nedir?</p>
     <button class="quiz__opt">En az bir 1 içeren string'ler<span class="why">$q_2$'ye bir kez girmek yetmez: sonra gelen bir 0 makineyi $q_1$'e geri götürür. <code>10</code> reddedilir.</span></button>
@@ -473,7 +473,7 @@
     </ol>
     <p>State'lere kaydettikleri bilgiye göre ad ver ("tek sayıda 1 gördüm", "son symbol 0"), "ikinci daire" gibi değil. Diagram yanlış olsa bile bu adlar kısmi puan getirir.</p>
   </div>
-  <!-- Kaynak: Sipser 3e PDF s.65–67 (Designing finite automata, "from here to the moon", E1, E2) · weeks/02 ders notu "bir stringi compute ederken kaç farklı state e ihtiyacım olabilir?" · hocanın DFA sayfası: "Say what each state means… it earns partial credit when the diagram is wrong." -->
+  <!-- Kaynak: Sipser 3e PDF s.65–67 (Designing finite automata, "from here to the moon", E1, E2) · 2. hafta planı ders notu "bir stringi compute ederken kaç farklı state e ihtiyacım olabilir?" · hocanın DFA sayfası: "Say what each state means… it earns partial credit when the diagram is wrong." -->
   <div class="box box--example">
     <span class="box__label">Örnek · $E_1$: tek sayıda 1 (Sipser)</span>
     <p>Hatırlanacak tek şey: şu ana kadar görülen 1'lerin sayısı tek mi, çift mi. İki olasılık, iki state: $q_{even}$ ve $q_{odd}$. 1 okununca state değişir, 0 okununca aynı kalır. Start $q_{even}$, çünkü $\varepsilon$'da sıfır tane 1 var ve 0 çift. Accept $q_{odd}$.</p>
@@ -503,7 +503,7 @@
     <div class="w-languages-dfa-fig" data-preset="board4" role="img" aria-label="Tahtadaki dört state'li DFA"></div>
     <p>Tahtadaki örnek string <code>0010100000100</code>: son 1'den sonra iki 0 var, makine $q_3$'te biter, accept. $q_1$ ve $q_3$'ün altına kırmızı nokta konmuştu: ikisi de accept ve ikisinin okları aynı yere gidiyor (1 ile $q_1$'e, 0 ile $q_2$'ye). Aynı davranan iki state birleştirilebilir. Birleştirince Sipser'in üç state'li $M_1$'i çıkar. Derste bu işi sistematik yapan <strong>DFA minimization</strong> algoritmasının adı geçti; bu ders için "aynı davranan state'ler birleşir" fikri yeterli.</p>
   </div>
-  <!-- Kaynak: 2026-09-21-Note-12-22.pdf s.1 orta-alt (0010100000100, L = {1, 100, 10000, …, 01, 0100, …}, q0 "no 1s seen yet", q1 "1 seen but no following zeros yet", q1 ve q3 altında kırmızı nokta) · weeks/02 ders notu "dfa minimization algorithm". Kırmızı noktaların anlamı tahtada yazmıyor; iki state'in hem accept hem eşdeğer olduğu brute force ile doğrulandı. -->
+  <!-- Kaynak: 2026-09-21-Note-12-22.pdf s.1 orta-alt (0010100000100, L = {1, 100, 10000, …, 01, 0100, …}, q0 "no 1s seen yet", q1 "1 seen but no following zeros yet", q1 ve q3 altında kırmızı nokta) · 2. hafta planı ders notu "dfa minimization algorithm". Kırmızı noktaların anlamı tahtada yazmıyor; iki state'in hem accept hem eşdeğer olduğu brute force ile doğrulandı. -->
   <div class="box box--exam" data-exam="efe-wk02-Q14"><span class="box__label">Hafta 2 notların Q14 · ödev sorusu</span>
     <p>"Σ = {0,1}. 'Çift sayıda 0 içeren' string'leri tanıyan DFA tasarla. State'ler ne 'hatırlıyor'? Tablo + 5-tuple yaz."</p>
     <details class="hint"><summary>İpucu 1</summary><div><p>Tarifin 1. adımı: okurken neyi bilmen gerekiyor? 0'ların tam sayısı mı, yoksa daha azı mı yeter?</p></div></details>
@@ -528,7 +528,7 @@ odd 0 -&gt; even
 odd 1 -&gt; odd</pre>
       <p class="src">Bu metni aşağıdaki checker'a yapıştırıp "even number of 0s" hedefiyle kontrol edebilirsin.</p>
     </div></details>
-    <!-- Kaynak: weeks/02-mathematical-preliminaries.md, Q14 (Efe'nin "Cevabım" satırı boş) ve açıklaması. Sorunun tam metni dosyadan alındı. -->
+    <!-- Kaynak: 2. hafta planı, Q14 (Efe'nin "Cevabım" satırı boş) ve açıklaması. Sorunun tam metni dosyadan alındı. -->
   </div>
   <h3>Checker: DFA'n gerçekten bu language'ı mı tanıyor?</h3>
   <p>Hedef bir language seç ve DFA'nı kutuya yaz. Sayfa, length'i 8'e kadar olan <strong>bütün</strong> string'leri (511 tane) hem senin DFA'nda çalıştırıyor hem de hedef language'ın tanımıyla karşılaştırıyor. Bir fark bulursa en kısa karşı örneği gösteriyor. Eksik okları da işaretliyor ve tek tıkla bir dead state'e yönlendirebiliyor.</p>
@@ -676,7 +676,7 @@ d 0,1 -&gt; d</pre>
     <p><strong>Leading zeros olmadan</strong> ("without leading zeros!"): orijinal sayının başında fazladan 0 yoksa ters çevrilmiş string <code>0</code>'la <em>bitemez</em>, tek istisna sayının kendisi <code>0</code> ise. O zaman language $\{0\} \cup \{0w1 \mid w \in \Sigma^*\}$ olur. Tahtadaki turuncu DFA: start'tan 0 ile accept'e; accept'te 1 gelirse orada kal, 0 gelirse "son symbol 0" state'ine geç; oradan 1 gelince accept'e dön. Start'tan 1 gelirse dead state.</p>
     <div class="w-languages-dfa-fig" data-preset="evenbinR_strict" role="img" aria-label="E^R, leading zeros yok"></div>
   </div>
-  <!-- Kaynak: 2026-09-21-Note-12-22.pdf s.1 orta bölüm (E, 3 state'li DFA ve mavi/kırmızı izler, "too many states", "odd until now / even until now", "ε ∉ L", E^R, "evens in reverse order", "strings that start with zero", "allowing leading zeros", Z, turuncu DFA, "without leading zeros!", 0011001 ve ok) · weeks/02 ders notu ve Q15 · exams/README.md 26 Ekim ("Leading zeros were accepted"). Tahtadaki "357" sayısının bağlamı okunamadı, kullanılmadı. -->
+  <!-- Kaynak: 2026-09-21-Note-12-22.pdf s.1 orta bölüm (E, 3 state'li DFA ve mavi/kırmızı izler, "too many states", "odd until now / even until now", "ε ∉ L", E^R, "evens in reverse order", "strings that start with zero", "allowing leading zeros", Z, turuncu DFA, "without leading zeros!", 0011001 ve ok) · 2. hafta planı ders notu ve Q15 · exams/README.md 26 Ekim ("Leading zeros were accepted"). Tahtadaki "357" sayısının bağlamı okunamadı, kullanılmadı. -->
   <div class="box box--exam" data-exam="efe-wk02-Q15"><span class="box__label">Hafta 2 notların Q15 · ödev sorusu</span>
     <p>"Binary'de çift sayılar (E) için DFA. Bir binary sayının çift olup olmadığına hangi bit karar verir? <code>0010</code> language'da mı olmalı (leading zeros)? <code>ε</code> ne olmalı?"</p>
     <details class="hint"><summary>İpucu 1</summary><div><p>Ondalık sistemde bir sayının çift olduğunu son basamağa bakarak anlarsın. Binary'de de öyle. DFA o basamağı ne zaman görür?</p></div></details>
@@ -705,7 +705,7 @@ dead 0,1 -&gt; dead</pre>
       <div class="w-languages-dfa-fig" data-src="sol-q15b" data-pos='{"s":[0,0.6],"zero":[1.4,0],"dead":[2.8,0],"odd":[1.4,1.4],"even":[2.8,1.4]}' role="img" aria-label="E, leading zeros yasak"></div>
       <p>Sınavda böyle bir belirsizlik varsa seçtiğin tanımı bir cümleyle yaz ("leading zeros kabul ediliyor") ve DFA'yı ona göre kur.</p>
     </div></details>
-    <!-- Kaynak: weeks/02-mathematical-preliminaries.md, Q15 (Efe'nin "Cevabım" satırı boş) ve açıklaması. -->
+    <!-- Kaynak: 2. hafta planı, Q15 (Efe'nin "Cevabım" satırı boş) ve açıklaması. -->
   </div>
   <div class="box box--trap">
     <span class="box__label">Tuzaklar</span>
@@ -909,7 +909,7 @@ a 0,1 -&gt; a</pre>
       <p>Sadece accept ve non-accept state'lerin yeri değişir: $F = \{q_2\}$ yerine $F = \{q_1\}$. Yeni makine $(\{q_1, q_2\}, \{0,1\}, \delta, q_1, \{q_1\})$; $\delta$ aynı.</p>
       <p>Artık 0 ile biten string'ler <strong>ve</strong> $\varepsilon$ kabul ediliyor. $\varepsilon$ da "1 ile bitmeyen" bir string, kabul edilmesi doğru. Çıkan makine tam olarak Sipser'in $M_3$'ü. Yaptığın şey yukarıdaki genel kuralın bir örneği: $F$ yerine $Q - F$.</p>
     </div></details>
-    <!-- Kaynak: weeks/02-mathematical-preliminaries.md, Q13 (Efe'nin "Cevabım" satırı boş) ve açıklaması · Sipser Ex 1.9 (M3). -->
+    <!-- Kaynak: 2. hafta planı, Q13 (Efe'nin "Cevabım" satırı boş) ve açıklaması · Sipser Ex 1.9 (M3). -->
   </div>
   <div class="box box--trap">
     <span class="box__label">Tuzaklar</span>
@@ -919,7 +919,7 @@ a 0,1 -&gt; a</pre>
       <li>Bu hile sadece DFA'da çalışır. NFA'da accept state'leri çevirmek complement vermez; nedeni NFA dersinde.</li>
     </ul>
   </div>
-  <!-- Kaynak: weeks/02 "Questions" kısmındaki closure sorusu ve açıklaması · weeks/02 Q13 ve açıklaması · Sipser Ex 1.7 ve 1.9 (M2, M3) · Sipser Exercise 1.5 (complement inşaları) sonraki derste. -->
+  <!-- Kaynak: 2. hafta planı "Questions" kısmındaki closure sorusu ve açıklaması · 2. hafta planı Q13 ve açıklaması · Sipser Ex 1.7 ve 1.9 (M2, M3) · Sipser Exercise 1.5 (complement inşaları) sonraki derste. -->
   <div class="quiz" id="q-comp-m2swap">
     <p class="quiz__q">$M_2$'de $F = \{q_2\}$ yerine $F = \{q_1\}$ yaparsan makine hangi language'ı tanır?</p>
     <button class="quiz__opt">0 ile biten string'ler<span class="why">$\varepsilon$'u unuttun: start state $q_1$ artık accept, yani $\varepsilon$ kabul ediliyor.</span></button>
@@ -979,7 +979,7 @@ a 0,1 -&gt; a</pre>
       <li>Induction'da step'i yazıp basis'i unutmak ispatı geçersiz kılar: domino taşlarının devrilmesi için ilkinin düşmesi gerekir.</li>
     </ul>
   </div>
-  <!-- Kaynak: Sipser 3e PDF s.45–47 (0.4 Types of proof: Theorem 0.22, Example 0.23, Theorem 0.24, proof by induction) · weeks/02 Q6, Q7 ve açıklamaları · exams/README.md (ispatta cümle sırası puanlanıyor; 26 Ekim pumping lemma açılışı). -->
+  <!-- Kaynak: Sipser 3e PDF s.45–47 (0.4 Types of proof: Theorem 0.22, Example 0.23, Theorem 0.24, proof by induction) · 2. hafta planı Q6, Q7 ve açıklamaları · exams/README.md (ispatta cümle sırası puanlanıyor; 26 Ekim pumping lemma açılışı). -->
   <div class="quiz" id="q-proof-kind">
     <p class="quiz__q">"$L$ regular değildir" ispatı vizede "Assume $L$ is regular." diye başlar. Bu hangi ispat türü?</p>
     <button class="quiz__opt">Proof by construction<span class="why">Construction bir nesnenin var olduğunu onu kurarak gösterir ("$L$ regular" için DFA kurmak). Burada bir şeyin <em>olmadığı</em> gösteriliyor.</span></button>

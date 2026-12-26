@@ -10,11 +10,11 @@ structure has not changed in five years.
 
 | Q | Points | Task | Week |
 |---|--------|------|------|
-| P1 | 20 | **Construct a DFA** — two languages | [3](../weeks/03-regular-languages-finite-automata.md) |
-| P2 | 20 | **Construct an NFA** — two languages, *minimum states* | [3](../weeks/03-regular-languages-finite-automata.md) |
-| P3 | 15-25 | **Prove a language is not regular** — pumping lemma | [4](../weeks/04-pumping-lemma-regular.md) |
-| P4 | 20-30 | **Give a CFG _and_ a PDA** for one language | [5](../weeks/05-context-free-grammars.md), [6](../weeks/06-pushdown-automata.md) |
-| P5 | 10-20 | **Prove a language is not context-free** — CFL pumping lemma | [7](../weeks/07-pumping-lemma-cfl.md) |
+| P1 | 20 | **Construct a DFA** — two languages | 3 |
+| P2 | 20 | **Construct an NFA** — two languages, *minimum states* | 3 |
+| P3 | 15-25 | **Prove a language is not regular** — pumping lemma | 4 |
+| P4 | 20-30 | **Give a CFG _and_ a PDA** for one language | 5, 6 |
+| P5 | 10-20 | **Prove a language is not context-free** — CFL pumping lemma | 7 |
 
 Verified across 2020, 2022, 2023 and 2024. The 2020 paper swapped P5 for a Turing
 machine variant equivalence proof (`HopTM`), so week 9 is not entirely safe to skip.

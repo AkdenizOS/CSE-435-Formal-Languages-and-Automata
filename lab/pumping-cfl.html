@@ -49,7 +49,7 @@
           <h1>CFL pumping lemma ile 'context-free değildir' ispatı</h1>
           <p class="lead">Vizenin son sorusu: "Prove that the following language is not context-free." Bu derste bir grammar'ın neden her şeyi üretemediğini, parse tree'den çıkan <em>pumping lemma for context-free languages</em>'ı kelimesi kelimesine, beş parçalı bölmenin bütün durumlarını nasıl kapatacağını ve hocanın 2024 P5 çözümünü göreceksin. Regular dillerin pumping lemma'sını (önceki ders) bildiğini varsayıyoruz; yapı aynı, sadece parça sayısı ve pencere değişiyor.</p>
           <p class="src">Not: CFL pumping lemma dersinin (Ekim ortası) tahta notu ya da slaytı repoda yok; konu Sipser 2.3, hocanın 26 Ekim tekrar dersindeki 2024 P5 tahta çözümü ve eski sınav çözümleri üzerinden anlatıldı.</p>
-          <!-- Kaynak: Sipser 3e §2.3 (PDF s.149–153: Figure 2.33, Thm 2.34, proof idea + Figure 2.35, proof, Ex 2.36–2.38) · alıştırma 2.2, problemler 2.18, 2.30, 2.31, 2.33, 2.36 (PDF s.178–181), seçili çözümler 2.18, 2.30(b)(c) (PDF s.185–186) · exams/README.md "Instructor's midterm review — 26 Oct 2026", Pumping lemma proofs maddeleri ve k = mn uyarısı · resources/2026-2027-fall/2026-10-26-midterm-2024-solved-board.pdf s.5 (hocanın P5 tahtası) · exams/2024-midterm-solutions.pdf s.3 · exams/2024-midterm.pdf P5 · exams/2019-midterm-solutions.pdf s.2 P5 · exams/2020-midterm.pdf P4(c) · weeks/07-pumping-lemma-cfl.md · hocanın sitesindeki pumping duel aracının CF modu. Bütün ispatlar ve gramerler python3 ile brute force kontrol edildi. -->
+          <!-- Kaynak: Sipser 3e §2.3 (PDF s.149–153: Figure 2.33, Thm 2.34, proof idea + Figure 2.35, proof, Ex 2.36–2.38) · alıştırma 2.2, problemler 2.18, 2.30, 2.31, 2.33, 2.36 (PDF s.178–181), seçili çözümler 2.18, 2.30(b)(c) (PDF s.185–186) · exams/README.md "Instructor's midterm review — 26 Oct 2026", Pumping lemma proofs maddeleri ve k = mn uyarısı · resources/2026-2027-fall/2026-10-26-midterm-2024-solved-board.pdf s.5 (hocanın P5 tahtası) · exams/2024-midterm-solutions.pdf s.3 · exams/2024-midterm.pdf P5 · exams/2019-midterm-solutions.pdf s.2 P5 · exams/2020-midterm.pdf P4(c) · 7. hafta planı · hocanın sitesindeki pumping duel aracının CF modu. Bütün ispatlar ve gramerler python3 ile brute force kontrol edildi. -->
         </header>
 
 <article class="lesson">
@@ -79,7 +79,7 @@
       <li>2019 ve 2024 vizelerinde bu soru P5'ti: 2019'da 20, 2024'te 15 puan. 2020'de P4'ün içinde "decide whether they are context-free or not" diye geldi; o yılın P5'i başka bir konuydu (HopTM). 2023 vizesinde bu tip soru yok.</li>
     </ul>
   </div>
-  <!-- Kaynak: Sipser §2.3 giriş ve Figure 2.33 (PDF s.149) · weeks/07 Goals · exams/README.md soru tablosu (P5) · 2019 ve 2024 vize kâğıtları (puanlar) · 2020 P4 metni ve exams/README.md (2020 P5 = HopTM) · exams/2023-midterm-solutions.pdf (dört soru, P5 yok). -->
+  <!-- Kaynak: Sipser §2.3 giriş ve Figure 2.33 (PDF s.149) · 7. hafta planı Goals · exams/README.md soru tablosu (P5) · 2019 ve 2024 vize kâğıtları (puanlar) · 2020 P4 metni ve exams/README.md (2020 P5 = HopTM) · exams/2023-midterm-solutions.pdf (dört soru, P5 yok). -->
   <div class="box box--trap">
     <span class="box__label">Tuzaklar</span>
     <ul>
@@ -131,7 +131,7 @@
     </ol>
     <p>Stepper'daki iki grammar için: $S \to aSb \mid ab$'de $b = 3$, $|V| = 1$, $p = 3^2 = 9$. CNF grammar'da $b = 2$, $|V| = 4$, $p = 2^5 = 32$.</p>
   </div>
-  <!-- Kaynak: Sipser Thm 2.34 proof idea (Figure 2.35 "Surgery on parse trees") ve proof (PDF s.150–151) · weeks/07 Key concepts ("p = b^(|V|+1)", "repeated variable on a root-to-leaf path"). İki grammar'ın a^nb^n (n ≥ 1) ürettiği python ile uzunluk 10'a kadar kontrol edildi. -->
+  <!-- Kaynak: Sipser Thm 2.34 proof idea (Figure 2.35 "Surgery on parse trees") ve proof (PDF s.150–151) · 7. hafta planı Key concepts ("p = b^(|V|+1)", "repeated variable on a root-to-leaf path"). İki grammar'ın a^nb^n (n ≥ 1) ürettiği python ile uzunluk 10'a kadar kontrol edildi. -->
   <div class="box box--trap">
     <span class="box__label">Tuzaklar</span>
     <ul>
@@ -295,7 +295,7 @@
       <p>One of the two cases must occur, and both contradict condition 1. Therefore $B$ is not context-free. ∎</p>
       <p>Sipser bu ispatta şart 3'ü hiç kullanmıyor. Kontrol: python ile $p = 1..6$, bütün split'ler $i = 2$ ile dışarı.</p>
     </div></details>
-    <!-- Kaynak: Sipser Example 2.36 (PDF s.152). weeks/07 Practice: "Prove {aⁿbⁿcⁿ} is not context-free, covering every case of the split". -->
+    <!-- Kaynak: Sipser Example 2.36 (PDF s.152). 7. hafta planı Practice: "Prove {aⁿbⁿcⁿ} is not context-free, covering every case of the split". -->
   </div>
   <div class="box box--trap">
     <span class="box__label">Tuzaklar</span>
@@ -596,7 +596,7 @@
     </table></div>
     <p>Kullanımı regular closure ile aynı: "Assume $L$ is CF. Then $L \cap R$ is CF. But $L \cap R$ = (CF olmadığını bildiğimiz bir dil). Contradiction."</p>
   </div>
-  <!-- Kaynak: weeks/07 Key concepts ("CFLs are closed under ∪, ∘, *, and intersection with a regular language, but not under ∩ or complement") · Sipser Exercise 2.16 (regular operations), 2.15 (S → SS yetmez), Problem 2.18(a) seçili çözümü (PDF s.185), Exercise 2.2 (PDF s.178). Exercise 2.15 karşı örneği (S → aSb | ε + S → SS, aababb) python ile kontrol edildi. -->
+  <!-- Kaynak: 7. hafta planı Key concepts ("CFLs are closed under ∪, ∘, *, and intersection with a regular language, but not under ∩ or complement") · Sipser Exercise 2.16 (regular operations), 2.15 (S → SS yetmez), Problem 2.18(a) seçili çözümü (PDF s.185), Exercise 2.2 (PDF s.178). Exercise 2.15 karşı örneği (S → aSb | ε + S → SS, aababb) python ile kontrol edildi. -->
   <div class="box box--exam" data-exam="sipser-2.2"><span class="box__label">Sipser Exercise 2.2 · kitap alıştırması</span>
     <p>"a. Use the languages $A = \{a^mb^nc^n \mid m, n \ge 0\}$ and $B = \{a^nb^nc^m \mid m, n \ge 0\}$ together with Example 2.36 to show that the class of context-free languages is not closed under intersection. b. Use part (a) and DeMorgan's law (Theorem 0.20) to show that the class of context-free languages is not closed under complementation."</p>
     <details class="hint"><summary>İpucu 1</summary><div><p>$A$ ve $B$ için birer grammar yaz. $A \cap B$'deki bir string'de hangi sayılar eşit olmak zorunda?</p></div></details>
@@ -606,7 +606,7 @@
       <p><strong>(b)</strong> Suppose the class were closed under complement. It is closed under union, so for CFLs $A$, $B$ the language $\overline{\overline{A} \cup \overline{B}}$ would be context-free. By De Morgan's law this is $A \cap B$, which part (a) showed need not be context-free. Contradiction, so the class is not closed under complement.</p>
       <p>Kontrol: $A \cap B = a^nb^nc^n$ eşitliği python ile uzunluk 9'a kadar doğrulandı.</p>
     </div></details>
-    <!-- Kaynak: Sipser Exercise 2.2 (PDF s.178). Seçili çözüm yok. weeks/07 Practice: "Show CFLs are not closed under intersection with a counterexample". -->
+    <!-- Kaynak: Sipser Exercise 2.2 (PDF s.178). Seçili çözüm yok. 7. hafta planı Practice: "Show CFLs are not closed under intersection with a counterexample". -->
   </div>
   <div class="box box--exam" data-exam="sipser-2.18b"><span class="box__label">Sipser Problem 2.18(b) · kitap alıştırması</span>
     <p>"a. Let $C$ be a context-free language and $R$ be a regular language. Prove that the language $C \cap R$ is context free. b. Let $A = \{w \mid w \in \{a,b,c\}^*$ and $w$ contains equal numbers of $a$'s, $b$'s, and $c$'s$\}$. Use part (a) to show that $A$ is not a CFL."</p>

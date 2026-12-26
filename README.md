@@ -19,22 +19,22 @@ papers are the most valuable material in this repository — see
 
 ## Weekly plan
 
-| # | Topic | Note |
-|---|-------|------|
-| 1 | Course overview | [weeks/01](weeks/01-course-overview.md) |
-| 2 | Mathematical preliminaries | [weeks/02](weeks/02-mathematical-preliminaries.md) |
-| 3 | Regular languages, finite automata | [weeks/03](weeks/03-regular-languages-finite-automata.md) |
-| 4 | Pumping lemma for regular languages | [weeks/04](weeks/04-pumping-lemma-regular.md) |
-| 5 | Context-free grammars | [weeks/05](weeks/05-context-free-grammars.md) |
-| 6 | Pushdown automata | [weeks/06](weeks/06-pushdown-automata.md) |
-| 7 | Pumping lemma for CFLs | [weeks/07](weeks/07-pumping-lemma-cfl.md) |
-| 8 | Turing machines | [weeks/08](weeks/08-turing-machines.md) |
-| 9 | Variants of Turing machines | [weeks/09](weeks/09-turing-machine-variants.md) |
-| 10 | Decidability | [weeks/10](weeks/10-decidability.md) |
-| 11 | Undecidability | [weeks/11](weeks/11-undecidability.md) |
-| 12 | Reducibility | [weeks/12](weeks/12-reducibility.md) |
-| 13 | NP and NP-completeness | [weeks/13](weeks/13-np-completeness.md) |
-| 14 | Advanced topics in complexity | [weeks/14](weeks/14-advanced-complexity.md) |
+| # | Topic |
+|---|-------|
+| 1 | Course overview |
+| 2 | Mathematical preliminaries |
+| 3 | Regular languages, finite automata |
+| 4 | Pumping lemma for regular languages |
+| 5 | Context-free grammars |
+| 6 | Pushdown automata |
+| 7 | Pumping lemma for CFLs |
+| 8 | Turing machines |
+| 9 | Variants of Turing machines |
+| 10 | Decidability |
+| 11 | Undecidability |
+| 12 | Reducibility |
+| 13 | NP and NP-completeness |
+| 14 | Advanced topics in complexity |
 
 ## Textbook
 
@@ -48,16 +48,15 @@ notes points at the exact Sipser page.
 ```
 README.md        This page
 course-info.md   Syllabus summary, resource map (Sipser page offsets), glossary
-weeks/NN-*.md    One file per week: the shared plan on top, everyone's notes below
 exams/           Past papers 2019-2024, pattern analysis, midterm and final prep
 resources/       Syllabus PDF, books/, 2026-2027-fall/ (the instructor's board notes from that term)
 ```
 
 ## Taking notes
 
-Open the week, scroll to the bottom, write under your own heading:
+Keep your notes in `assignments/<term>-<you>/`, one file per week, and never edit
+someone else's folder.
 
-```markdown
 ## Notes — <Name> (<term>)
 ### Lecture
 ### Worked out by hand
@@ -72,17 +71,15 @@ different sections merge in git without conflicts.
 
 | What | Who edits it | When |
 |------|-------------|------|
-| Top of `weeks/NN-*.md` (goals, reading, practice) | **anyone** | Only when the course itself changes — a new topic, a better reading, a correction. |
-| `## Notes — <you>` in a week file | **only you** | Every week. |
 | `course-info.md`, `exams/README.md` | **anyone** | When you learn something durable: a new exam pattern, a better source. |
 | `assignments/<term>-<you>-*` | **only you** | Your assignments, projects, submissions, if the course has them. |
 | `resources/<term>/` | **anyone in that term** | Slides and handouts the instructor issued that term. |
 | `exams/` | **anyone** | When you get hold of a new paper — blank or answered. Put the writer's surname in the filename (`2025-final-answered-altungoz.pdf`). |
 Two students in different years never touch the same file except to improve the
-shared plan — which is the point.
+shared pages — which is the point.
 
 ## Terms
 
 | Term | Instructor | Schedule | Midterm | Final | Notes |
 |------|-----------|----------|---------|-------|-------|
-| Fall 2026-2027 | Dr. Öğr. Üyesi Murat Ak | Mondays 09:30–12:20, D206 | TBD | TBD | Board notes in [resources/2026-2027-fall/](resources/2026-2027-fall/); Efe — in every week file |
+| Fall 2026-2027 | Dr. Öğr. Üyesi Murat Ak | Mondays 09:30–12:20, D206 | TBD | TBD | Board notes in [resources/2026-2027-fall/](resources/2026-2027-fall/); [Lab lessons](https://akdenizos.org/lab/cse-435/) |

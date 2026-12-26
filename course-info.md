@@ -94,8 +94,7 @@ instead — it matches the weekly topic order more closely. See
 ### Textbook mismatch, and why Sipser is used
 
 The syllabus cites Hopcroft-Motwani-Ullman. This repository has Sipser 3rd edition.
-The weekly topics map onto Sipser almost one to one, so every reading link in the
-week notes points at Sipser with an exact page.
+The weekly topics map onto Sipser almost one to one.
 
 | Week | Topic | Sipser |
 |------|-------|--------|
@@ -115,7 +114,6 @@ week notes points at Sipser with an exact page.
 | 14 | Advanced complexity | Ch. 8, 9 |
 
 Sipser page offset: **printed page + 24 = PDF page** (verified on printed 36, 66, 126).
-The week notes' `#page=` links already have this applied.
 
 ### Files
 

@@ -1,5 +1,5 @@
 {
- "lead": "Otomatlar ve diller: etkileşimli dersler, notlar ve 2018'den beri çıkmış sınavlar.",
+ "lead": "Otomatlar ve diller: etkileşimli dersler ve 2018'den beri çıkmış sınavlar.",
  "start": {
   "title": "İlk dersten başla",
   "page": "?konu=languages-dfa"
@@ -224,68 +224,6 @@
     {
      "title": "Final 2018 çözümleri",
      "file": "exams/2018-final-solutions.pdf"
-    }
-   ]
-  },
-  {
-   "title": "Haftalık notlar",
-   "note": "Her haftanın hedefleri, kavramları ve okuma listesi (İngilizce)",
-   "items": [
-    {
-     "title": "1 · Course Overview",
-     "file": "weeks/01-course-overview.md"
-    },
-    {
-     "title": "2 · Mathematical Preliminaries",
-     "file": "weeks/02-mathematical-preliminaries.md"
-    },
-    {
-     "title": "3 · Regular Languages and Finite Automata",
-     "file": "weeks/03-regular-languages-finite-automata.md"
-    },
-    {
-     "title": "4 · Pumping Lemma for Regular Languages",
-     "file": "weeks/04-pumping-lemma-regular.md"
-    },
-    {
-     "title": "5 · Context-Free Languages and Grammars",
-     "file": "weeks/05-context-free-grammars.md"
-    },
-    {
-     "title": "6 · Pushdown Automata",
-     "file": "weeks/06-pushdown-automata.md"
-    },
-    {
-     "title": "7 · Pumping Lemma for Context-Free Languages",
-     "file": "weeks/07-pumping-lemma-cfl.md"
-    },
-    {
-     "title": "8 · Turing Machines",
-     "file": "weeks/08-turing-machines.md"
-    },
-    {
-     "title": "9 · Variants of Turing Machines",
-     "file": "weeks/09-turing-machine-variants.md"
-    },
-    {
-     "title": "10 · Decidability",
-     "file": "weeks/10-decidability.md"
-    },
-    {
-     "title": "11 · Undecidability",
-     "file": "weeks/11-undecidability.md"
-    },
-    {
-     "title": "12 · Reducibility",
-     "file": "weeks/12-reducibility.md"
-    },
-    {
-     "title": "13 · NP and NP-Completeness",
-     "file": "weeks/13-np-completeness.md"
-    },
-    {
-     "title": "14 · Advanced Topics in Complexity",
-     "file": "weeks/14-advanced-complexity.md"
     }
    ]
   }
