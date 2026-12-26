@@ -8,6 +8,7 @@
   {
    "title": "Regular languages",
    "note": "DFA, NFA, regular expression ve pumping lemma",
+   "exam": "vize",
    "items": [
     {
      "slug": "languages-dfa",
@@ -78,6 +79,7 @@
   {
    "title": "Context-free languages",
    "note": "CFG, PDA ve CFL pumping lemma",
+   "exam": "vize",
    "items": [
     {
      "slug": "cfg",
@@ -115,8 +117,9 @@
    ]
   },
   {
-   "title": "Tekrar",
-   "note": "Dil sınıflandırma ve vize stratejisi",
+   "title": "Vize sınavı",
+   "note": "Vize stratejisi, soru kalıpları ve çıkmış vizeler",
+   "exam": "vize",
    "items": [
     {
      "slug": "midterm-strategy",
@@ -127,12 +130,45 @@
      "tags": [
       "Vize öncesi"
      ]
+    },
+    {
+     "title": "Soru kalıpları ve hazırlık",
+     "file": "exams/README.md"
+    },
+    {
+     "title": "Vize 2025 çözümleri",
+     "file": "exams/2025-midterm-solutions.pdf"
+    },
+    {
+     "title": "Vize 2024",
+     "file": "exams/2024-midterm.pdf"
+    },
+    {
+     "title": "Vize 2024 çözümleri",
+     "file": "exams/2024-midterm-solutions-typed.pdf"
+    },
+    {
+     "title": "Vize 2023 çözümleri",
+     "file": "exams/2023-midterm-solutions.pdf"
+    },
+    {
+     "title": "Vize 2022",
+     "file": "exams/2022-midterm.pdf"
+    },
+    {
+     "title": "Vize 2020",
+     "file": "exams/2020-midterm.pdf"
+    },
+    {
+     "title": "Vize 2019 çözümleri",
+     "file": "exams/2019-midterm-solutions.pdf"
     }
    ]
   },
   {
-   "title": "Finale hazırlık",
-   "note": "Final çalışma dersi",
+   "title": "Final sınavı",
+   "note": "Çalışma dersi, soru seti ve çıkmış finaller",
+   "exam": "final",
    "items": [
     {
      "slug": "final-review",
@@ -140,6 +176,54 @@
      "lecture": "Final",
      "min": 61,
      "desc": "Dil sınıfını bağlamdan çıkar, makineyi kur veya kanıtı adım adım yaz."
+    },
+    {
+     "title": "Final ders notları",
+     "file": "resources/final-study/CSE-435-Final-Ders-Notlari.pdf"
+    },
+    {
+     "title": "Çalışma rehberi",
+     "file": "resources/final-study/practice/1_Rehber.pdf"
+    },
+    {
+     "title": "Soru seti",
+     "file": "resources/final-study/practice/2_Soru_Seti.pdf"
+    },
+    {
+     "title": "Özet kâğıdı",
+     "file": "resources/final-study/practice/3_Cheat_Sheet.pdf"
+    },
+    {
+     "title": "Final 2025 çözümleri",
+     "file": "exams/2025-final-solutions.pdf"
+    },
+    {
+     "title": "Final 2022",
+     "file": "exams/2022-final.pdf"
+    },
+    {
+     "title": "Final 2021",
+     "file": "exams/2021-final.pdf"
+    },
+    {
+     "title": "Final 2021 çözümleri",
+     "file": "exams/2021-final-solutions.pdf"
+    },
+    {
+     "title": "Final 2020",
+     "file": "exams/2020-final.pdf"
+    },
+    {
+     "title": "Bütünleme 2020",
+     "file": "exams/2020-makeup.pdf"
+    },
+    {
+     "title": "Final 2019",
+     "file": "exams/2019-final.pdf"
+    },
+    {
+     "title": "Final 2018 çözümleri",
+     "file": "exams/2018-final-solutions.pdf"
     }
    ]
   },
@@ -202,98 +286,6 @@
     {
      "title": "14 · Advanced Topics in Complexity",
      "file": "weeks/14-advanced-complexity.md"
-    }
-   ]
-  },
-  {
-   "title": "Final çalışma seti",
-   "note": "Ders notları, soru seti ve özet kâğıdı",
-   "items": [
-    {
-     "title": "Final ders notları",
-     "file": "resources/final-study/CSE-435-Final-Ders-Notlari.pdf"
-    },
-    {
-     "title": "Çalışma rehberi",
-     "file": "resources/final-study/practice/1_Rehber.pdf"
-    },
-    {
-     "title": "Soru seti",
-     "file": "resources/final-study/practice/2_Soru_Seti.pdf"
-    },
-    {
-     "title": "Özet kâğıdı",
-     "file": "resources/final-study/practice/3_Cheat_Sheet.pdf"
-    }
-   ]
-  },
-  {
-   "title": "Çıkmış sınavlar",
-   "note": "2018'den beri vizeler, finaller ve soru kalıpları",
-   "items": [
-    {
-     "title": "Soru kalıpları ve hazırlık",
-     "file": "exams/README.md"
-    },
-    {
-     "title": "Final 2025 çözümleri",
-     "file": "exams/2025-final-solutions.pdf"
-    },
-    {
-     "title": "Vize 2025 çözümleri",
-     "file": "exams/2025-midterm-solutions.pdf"
-    },
-    {
-     "title": "Vize 2024",
-     "file": "exams/2024-midterm.pdf"
-    },
-    {
-     "title": "Vize 2024 çözümleri",
-     "file": "exams/2024-midterm-solutions-typed.pdf"
-    },
-    {
-     "title": "Vize 2023 çözümleri",
-     "file": "exams/2023-midterm-solutions.pdf"
-    },
-    {
-     "title": "Final 2022",
-     "file": "exams/2022-final.pdf"
-    },
-    {
-     "title": "Vize 2022",
-     "file": "exams/2022-midterm.pdf"
-    },
-    {
-     "title": "Final 2021",
-     "file": "exams/2021-final.pdf"
-    },
-    {
-     "title": "Final 2021 çözümleri",
-     "file": "exams/2021-final-solutions.pdf"
-    },
-    {
-     "title": "Final 2020",
-     "file": "exams/2020-final.pdf"
-    },
-    {
-     "title": "Bütünleme 2020",
-     "file": "exams/2020-makeup.pdf"
-    },
-    {
-     "title": "Vize 2020",
-     "file": "exams/2020-midterm.pdf"
-    },
-    {
-     "title": "Final 2019",
-     "file": "exams/2019-final.pdf"
-    },
-    {
-     "title": "Vize 2019 çözümleri",
-     "file": "exams/2019-midterm-solutions.pdf"
-    },
-    {
-     "title": "Final 2018 çözümleri",
-     "file": "exams/2018-final-solutions.pdf"
     }
    ]
   }
