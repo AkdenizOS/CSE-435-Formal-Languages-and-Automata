@@ -227,7 +227,7 @@
       <p>Start E0 ve accept, çünkü ε'da sıfır tane 0 (çift) ve sıfır tane 1 var. Son kontrol: 7 state'in her birinden bir 0-oku ve bir 1-oku çıkıyor; E2 ve O2'nin 1'i D'ye gidiyor. "Really a DFA indeed."</p>
       <p><strong>Kontrol:</strong> uzunluğu 10'a kadar bütün binary string'lerde bu tablo dilin tanımıyla aynı cevabı veriyor (brute force). Minimization da 7 verir: daha az state'le olmaz.</p>
     </div></details>
-    <p><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/2024-midterm.pdf">Orijinal soru (2024 vizesi)</a></p>
+    <p><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/archive/2024-midterm.pdf">Orijinal soru (2024 vizesi)</a></p>
     <!-- Kaynak: exams/2024-midterm.pdf P1(a) · 26 Ekim tahtası s.1 (iki çizim) · exams/2024-midterm-solutions.pdf s.1 (7-state tablo, aynı). Brute force ve minimization python ile. -->
   </div>
   <div class="box box--exam" data-exam="sipser-ex1.4b"><span class="box__label">Sipser Exercise 1.4(b) · kitap alıştırması</span>
@@ -344,7 +344,7 @@
       <p>Tahtadaki örnekler: <code>0</code>, <code>101</code> (5), <code>1010</code> (10), <code>1111</code> (15), <code>10100</code> (20), <code>11001</code> (25), <code>11110</code> (30). Hepsi $r_0$'da biter. Örneğin <code>10100</code>: $s \to r_1 \to r_2 \to r_0 \to r_0 \to r_0$.</p>
       <p>Aynı fikir her $k$ için çalışır: bir start + $k$ kalan state'i. <strong>Kontrol:</strong> uzunluk 12'ye kadar bütün string'lerde brute force ile doğru; minimal (6'dan azı olmaz).</p>
     </div></details>
-    <p><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/2024-midterm.pdf">Orijinal soru (2024 vizesi)</a></p>
+    <p><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/archive/2024-midterm.pdf">Orijinal soru (2024 vizesi)</a></p>
     <!-- Kaynak: exams/2024-midterm.pdf P1(b) · 26 Ekim tahtası s.1 (sağ: "accepts leading zeros", 0→2x, 1→2x+1, 8≡3, 16≡1, 17≡2, örnek liste) · exams/2024-midterm-solutions.pdf s.1. -->
   </div>
   <p class="w-dfa-design-guess"><b>Önce tahmin et:</b> $k = 3$ için <code>1101</code>'i oku. Hangi state'te biter? Sayının ondalık değeri ve 3'e kalanı ne?</p>
@@ -483,7 +483,7 @@
       <p>Örnekler: <code>011</code>: S→A→Y→Y kabul. <code>001010</code>: S→A→A→Y… kabul. <code>11010</code>: S→B→B→C→N→N red. <code>0</code>: A'da biter, red.</p>
       <p>Repodaki el yazısı anahtar aynı 6 state'i çiziyor ve doğru: uzunluk 12'ye kadar brute force ile kontrol edildi.</p>
     </div></details>
-    <p><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/2019-midterm-solutions.pdf">Orijinal soru ve el yazısı çözüm (2019)</a></p>
+    <p><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/archive/2019-midterm-solutions.pdf">Orijinal soru ve el yazısı çözüm (2019)</a></p>
     <!-- Kaynak: exams/2019-midterm-solutions.pdf s.1 P1(a) (soru ve anahtar). "Before" iki yorumu (ilk başlangıç / ilk bitiş) bu iki dil için aynı sonucu veriyor, python ile kontrol edildi. -->
   </div>
   <div class="box box--exam" data-exam="2023-mid-P1a"><span class="box__label">2023 vizesi P1(a) · çıkmış soru</span>
@@ -503,7 +503,7 @@
       <p>Örnekler: <code>010</code>: S→A→B→Y kabul. <code>11011</code>: S→C→C→Y kabul. <code>001101</code>: S→A→A→B→N red. <code>1</code>: C'de biter, red.</p>
       <p>Repodaki anahtar bir öğrencinin cevabı, resmî değil. Bu soruda doğru: aynı 6 state, brute force ile kontrol edildi.</p>
     </div></details>
-    <p><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/2023-midterm-solutions.pdf">Orijinal soru ve öğrenci çözümü (2023)</a></p>
+    <p><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/archive/2023-midterm-solutions.pdf">Orijinal soru ve öğrenci çözümü (2023)</a></p>
     <!-- Kaynak: exams/2023-midterm-solutions.pdf s.1 P1(a). -->
   </div>
   <div class="box box--trap">
@@ -546,7 +546,7 @@
       <p>5 state, minimal. Uzunluk 12'ye kadar bütün string'lerde 01 ve 10 sayılarını doğrudan sayan tanımla aynı (brute force); gözlem de aynı aralıkta kontrol edildi.</p>
     </div></details>
     <p class="src">Not: Repodaki el yazısı çözüm gözlemi doğru yazıyor ama çizdiği makine (bir NFA) <code>0</code> ve <code>1</code>'i reddediyor. Bu iki string'de hiç 01 ve 10 yok, sayılar eşit (0 = 0), yani dilde olmalılar. Çizimde ilk sembolden sonra gidilen state'ler accept değil ve accept state'e ancak ikinci bir sembolle varılıyor. Doğru cevap yukarıdaki DFA; kâğıtta tek sembollü string'leri kontrol etmeyi unutma.</p>
-    <p><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/2019-midterm-solutions.pdf">Orijinal soru ve el yazısı çözüm (2019)</a></p>
+    <p><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/archive/2019-midterm-solutions.pdf">Orijinal soru ve el yazısı çözüm (2019)</a></p>
     <!-- Kaynak: exams/2019-midterm-solutions.pdf s.1 P1(b). Anahtar NFA'sı: q0 (accept) −0→ A (0,1 döngü) −0→ F, q0 −1→ B (0,1 döngü) −1→ F; python ile sadece "0" ve "1"de yanlış (uzunluk ≤ 10). -->
   </div>
   <div class="box box--exam" data-exam="2023-mid-P1b"><span class="box__label">2023 vizesi P1(b) · çıkmış soru</span>
@@ -569,7 +569,7 @@
       <p>Sınavda 11 state'lik product da tam puan almalı (P1'de state sınırı yok). Yukarıdaki minimization widget'ında "2023 P1(b) anahtarının fikri"ni seçip 11'in 6'ya nasıl indiğini izleyebilirsin.</p>
     </div></details>
     <p class="src">Not: Bu anahtar bir öğrencinin cevabı, resmî değil. El yazısı okların bir kısmı taramada zor okunuyor; burada fikri (parity × son iki sembol) yeniden kurup doğruladık.</p>
-    <p><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/2023-midterm-solutions.pdf">Orijinal soru ve öğrenci çözümü (2023)</a></p>
+    <p><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/archive/2023-midterm-solutions.pdf">Orijinal soru ve öğrenci çözümü (2023)</a></p>
     <!-- Kaynak: exams/2023-midterm-solutions.pdf s.1 P1(b) (11 state: ·, 0, 1, even/odd × 00/01/10/11). Minimal 6 python ile. -->
   </div>
   <div class="box box--trap">
@@ -620,7 +620,7 @@
       </table></div>
       <p>6 state, minimal. ε ve sadece 0'lardan oluşan string'ler dilde: hiç 1 yok, bozulan bir grup yok. Örnekler: <code>001100111101100</code> run'ları 2, 4, 2 → kabul. <code>001110011</code>: üçüncü 1'den sonra 0 gelince c3 → D, red. Uzunluk 12'ye kadar brute force ile kontrol edildi.</p>
     </div></details>
-    <p><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/2020-midterm.pdf">Orijinal soru (2020 vizesi)</a></p>
+    <p><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/archive/2020-midterm.pdf">Orijinal soru (2020 vizesi)</a></p>
     <!-- Kaynak: exams/2020-midterm.pdf P1(b). Anahtar yok; cevap python ile kontrol edildi. -->
   </div>
   <div class="box box--trap">

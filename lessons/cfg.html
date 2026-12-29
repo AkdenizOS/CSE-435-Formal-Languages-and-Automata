@@ -295,7 +295,7 @@
       <p>Dilde olmayan $10$ üretilemez: $0$ ile başlamadığı için ilk kural $S \to E$ olmalı, $E$ ise sadece palindrome üretir.</p>
       <p>Repodaki çözüm (bir öğrencinin cevabı) aynı grammar'ı veriyor ve doğru: uzunluk 12'ye kadar bütün string'lerde dil ile birebir aynı, ayrıca hiçbir string'in iki parse tree'si yok.</p>
     </div></details>
-    <p><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/2023-midterm-solutions.pdf" target="_blank" rel="noopener">Orijinal soru ve öğrenci çözümü (s.2)</a></p>
+    <p><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/archive/2023-midterm-solutions.pdf" target="_blank" rel="noopener">Orijinal soru ve öğrenci çözümü (s.2)</a></p>
     <!-- Kaynak: exams/2023-midterm-solutions.pdf s.2 (el yazısı: S→0S1|E, E→0E0|1E1|ε). Brute force: uzunluk ≤ 12, fark yok, ambiguous string yok. -->
   </div>
   <div class="box box--exam" data-exam="2020-mid-P4a"><span class="box__label">2020 vizesi P4(a) · çıkmış soru</span>
@@ -311,7 +311,7 @@
       <p>$010$ dilde değil (ortası 1): $S \to 0P0$ ile başlamak gerekir, ama $P$ tek sembol olarak sadece $0$ verir.</p>
       <p>Bu kâğıdın çözümü repoda yok. Grammar brute force ile uzunluk 11'e kadar kontrol edildi. (c) şıkkı ($m$ divides $n$) context-free değil; ona CFL pumping lemma dersinde döneceğiz.</p>
     </div></details>
-    <p><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/2020-midterm.pdf" target="_blank" rel="noopener">Orijinal soru (2020 vizesi)</a></p>
+    <p><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/archive/2020-midterm.pdf" target="_blank" rel="noopener">Orijinal soru (2020 vizesi)</a></p>
     <!-- Kaynak: exams/2020-midterm.pdf P4(a) (boş kâğıt, anahtar yok). Grammar bu ders için yazıldı; uzunluk ≤ 11 brute force. -->
   </div>
   <div class="quiz" id="q-sogan">
@@ -367,7 +367,7 @@
       <p>$\varepsilon$: $S \Rightarrow B \Rightarrow A \Rightarrow \varepsilon$. Dilde olmayan $abbc$ ($k = 1 &lt; 3$) üretilemez: her $b$ ve her $c$ kendi $a$'sıyla birlikte gelir, bu yüzden $a$ sayısı en az $b$ ve $c$ sayılarının toplamı kadar olur.</p>
       <p>Bu cevap hocanın tahta çözümü ve 2024 anahtarıyla aynı. Brute force ile uzunluk 9'a kadar dil ile birebir aynı ve unambiguous.</p>
     </div></details>
-    <p><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/2024-midterm.pdf" target="_blank" rel="noopener">Orijinal soru (2024 vizesi)</a></p>
+    <p><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/archive/2024-midterm.pdf" target="_blank" rel="noopener">Orijinal soru (2024 vizesi)</a></p>
     <!-- Kaynak: exams/2024-midterm.pdf P4 · board s.4 · exams/2024-midterm-solutions.pdf P4(a) (typed key, aynı grammar). -->
   </div>
   <div class="box box--exam" data-exam="2020-mid-P4b"><span class="box__label">2020 vizesi P4(b) · çıkmış soru</span>
@@ -381,7 +381,7 @@
       <p>Kontrol: $aabbbbb$ ($m = 2$, $n = 5$): $S \Rightarrow aSbb \Rightarrow aaSbbbbb \Rightarrow aabbbbb$ (içte $aSbbb$).</p>
       <p>Bu grammar ambiguous: $aabbb$'nin iki parse tree'si var (Bölüm 8). Soru sadece bir CFG istiyor, bu bir hata değil. Brute force: uzunluk 12'ye kadar dil ile aynı.</p>
     </div></details>
-    <p><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/2020-midterm.pdf" target="_blank" rel="noopener">Orijinal soru (2020 vizesi)</a></p>
+    <p><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/archive/2020-midterm.pdf" target="_blank" rel="noopener">Orijinal soru (2020 vizesi)</a></p>
     <!-- Kaynak: exams/2020-midterm.pdf P4(b) (anahtar yok). x, y, z seçimi python ile m ≤ 30 için kontrol edildi. -->
   </div>
   <div class="quiz" id="q-sayma">
@@ -525,7 +525,7 @@
       <p>Kontrol: $abcd$: $S \Rightarrow aSd \Rightarrow aTd \Rightarrow aVd \Rightarrow abVcd \Rightarrow abcd$. $\;aacd$ ($i = 2$, $k = m = 1$): $S \Rightarrow aSd \Rightarrow aUd \Rightarrow aaVcd \Rightarrow aacd$. $\;bacd$ üretilemez: $b$ ancak $T$ ya da $V$ içinde gelir ve onlardan sonra hiç $a$ gelmez.</p>
       <p>Brute force: uzunluk 9'a kadar dil ile birebir aynı ve hiçbir string'in iki parse tree'si yok. Repodaki grammar uzunluk 8'e kadar dilde olmayan 286 string üretiyor.</p>
     </div></details>
-    <p><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/2019-midterm-solutions.pdf" target="_blank" rel="noopener">Orijinal soru ve el yazısı çözüm (s.2)</a></p>
+    <p><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/archive/2019-midterm-solutions.pdf" target="_blank" rel="noopener">Orijinal soru ve el yazısı çözüm (s.2)</a></p>
     <!-- Kaynak: exams/2019-midterm-solutions.pdf s.2 (sınav "CSE 436" koduyla, 28/10/2019). Hatalı anahtar ve düzeltme motorla ve python ile kontrol edildi. -->
   </div>
   <div class="box box--exam" data-exam="2019-mid-P4a"><span class="box__label">2019 vizesi P4(a) · çıkmış soru</span>
@@ -542,7 +542,7 @@
       <p>$110$ dilde değil (tek konumlar $1, 0$): ilk ve son sembol farklı olduğu için hiçbir kural ile başlanamaz.</p>
       <p>Brute force: düzeltilmiş grammar uzunluk 11'e kadar dil ile aynı; repodaki grammar 3, 7 ve 11 uzunluğundaki bütün string'leri kaçırıyor.</p>
     </div></details>
-    <p><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/2019-midterm-solutions.pdf" target="_blank" rel="noopener">Orijinal soru ve el yazısı çözüm (s.2)</a></p>
+    <p><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/archive/2019-midterm-solutions.pdf" target="_blank" rel="noopener">Orijinal soru ve el yazısı çözüm (s.2)</a></p>
     <!-- Kaynak: exams/2019-midterm-solutions.pdf s.2 (S→0TST0|1TST1|T, T→0|1). Örnekler (1, 0011110 ∈ L; ε, 10010, 1010, 110 ∉ L) python ile doğrulandı. -->
   </div>
   <div class="box box--exam" data-exam="sipser-2.6"><span class="box__label">Sipser Exercise 2.6 · kitap alıştırması</span>

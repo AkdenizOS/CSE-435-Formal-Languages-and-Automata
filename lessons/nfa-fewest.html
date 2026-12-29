@@ -152,7 +152,7 @@
       <p><strong>3 state:</strong> soru da 3 istiyor. DFA (dead state ile) 4 state olurdu, puanın yarısı. Daha azı olmaz: bütün 2 state'li NFA'lar denendi, hiçbiri bu dili tanımıyor (Bölüm 9'da fooling set ile de gösteriliyor).</p>
       <p><strong>Kontrol:</strong> uzunluğu 12'ye kadar bütün binary string'lerde bu NFA dilin tanımıyla aynı cevabı veriyor.</p>
     </div></details>
-    <p><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/2020-midterm.pdf">Orijinal soru (2020 vizesi)</a></p>
+    <p><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/archive/2020-midterm.pdf">Orijinal soru (2020 vizesi)</a></p>
     <!-- Kaynak: exams/2020-midterm.pdf P2(a) (anahtar yok) · tahta 2026-09-28 s.1, L2 = "every 3rd char is 1" DFA'sı (q2'de 0 ile dead state). Python ile uzunluk 12'ye kadar kontrol, 2-state arama sonuçsuz. -->
   </div>
   <div class="box box--exam" data-exam="sipser-ex1.7dgh"><span class="box__label">Sipser Exercise 1.7(d), (g), (h) · kitap alıştırması</span>
@@ -279,7 +279,7 @@
       <p><strong>Tuzak cevap:</strong> <code>aa</code>, <code>bb</code>, <code>cc</code> için üç ayrı accept state ($f_a, f_b, f_c$). Doğru ama 7 state, 2 fazla: $10 \cdot \tfrac14 = 2.5$ puan. Hoca tahtaya tam bunu çizip "two extra states, 1/4" yazdı. (−2 kuralıyla 6, −3 kuralıyla 4.)</p>
       <p><strong>Kontrol:</strong> uzunluğu 9'a kadar bütün $\{a,b,c\}$ string'lerinde (29524 string) doğru. 5'ten azı olmaz: Bölüm 9'daki fooling set.</p>
     </div></details>
-    <p><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/2024-midterm.pdf">Orijinal soru (2024 vizesi)</a></p>
+    <p><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/archive/2024-midterm.pdf">Orijinal soru (2024 vizesi)</a></p>
     <!-- Kaynak: exams/2024-midterm.pdf P2(a) · 26 Ekim tahtası s.2 (5 state'li çizim, üç accept'li çizim, "two extra states 1/4 ~2.5", "Start, wait for a, b, c, accept") · exams/2024-midterm-solutions.pdf s.2 (aynı tablo; "Start and accept must differ since |w| ≥ 2") · exams/README.md ("Merge end states that have no outgoing edges"). -->
   </div>
   <div class="w-nfa-fewest-figs">
@@ -337,7 +337,7 @@
       <p>Dilde: ε, <code>1</code>, <code>001</code>, <code>0011</code>, <code>001001</code>, <code>11001</code>. Dilde değil: <code>0</code>, <code>00</code>, <code>0010</code>, <code>0101</code>.</p>
       <p><strong>Kontrol:</strong> uzunluğu 12'ye kadar doğru. 2 state'le olmaz (fooling set: $(\varepsilon, \varepsilon), (0, 01), (00, 1)$, Bölüm 9).</p>
     </div></details>
-    <p><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/2020-midterm.pdf">Orijinal soru (2020 vizesi)</a> · <a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/resources/books/sipser-introduction-to-the-theory-of-computation-3e.pdf#page=120">Sipser 1.7(f) çözümü (PDF s.120)</a></p>
+    <p><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/archive/2020-midterm.pdf">Orijinal soru (2020 vizesi)</a> · <a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/resources/books/sipser-introduction-to-the-theory-of-computation-3e.pdf#page=120">Sipser 1.7(f) çözümü (PDF s.120)</a></p>
     <!-- Kaynak: exams/2020-midterm.pdf P2(b) (anahtar yok) · Sipser Exercise 1.7(f) (PDF s.108) ve Selected Solutions 1.7(f) çizimi (PDF s.120): aynı 3 state. Python ile kontrol. -->
   </div>
   <div class="box box--trap">
@@ -383,7 +383,7 @@
       <p><strong>Neden 3:</strong> hoca tahtaya "3 states are nec." yazıp sıraladı: "1. a 2. t 3. start". DFA çizseydin bir dead state daha gerekirdi: 4 state, puanın yarısı. Bütün 2 state'li NFA'ları deneyen bir arama da hiçbirinin bu dili tanımadığını gösterdi.</p>
       <p><strong>Kontrol:</strong> uzunluğu 8'e kadar bütün $\{a, c, g, t\}$ string'lerinde (87381 string) iki NFA da doğru.</p>
     </div></details>
-    <p><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/2024-midterm.pdf">Orijinal soru (2024 vizesi)</a></p>
+    <p><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/archive/2024-midterm.pdf">Orijinal soru (2024 vizesi)</a></p>
     <!-- Kaynak: exams/2024-midterm.pdf P2(b) · 26 Ekim tahtası s.2 (ε'lu 3-state çizim, "tatat", "tactg ∈ L", "3 states are nec.", "1. a 2. t 3. start") · exams/2024-midterm-solutions.pdf s.2 (tablo; "like 0 being divisible by 5") · exams/README.md ("Accept ε when nothing breaks the condition"). 2-state arama ve brute force python ile. -->
   </div>
   <div class="box box--rule">
@@ -460,7 +460,7 @@
       <p>Repodaki çözüm (bir öğrencinin cevabı) aynı 4 state'i çiziyor ve doğru. Bütün 3 state'li NFA'ları deneyen bir arama hiçbirinin bu dili tanımadığını gösterdi, yani 4 en az.</p>
       <p><strong>Kontrol:</strong> uzunluğu 9'a kadar bütün string'lerde doğru.</p>
     </div></details>
-    <p><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/2023-midterm-solutions.pdf">Orijinal soru ve öğrenci çözümü (2023)</a></p>
+    <p><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/archive/2023-midterm-solutions.pdf">Orijinal soru ve öğrenci çözümü (2023)</a></p>
     <!-- Kaynak: exams/2023-midterm-solutions.pdf s.1 P2(a): soru metni ve el yazısı 4-state çözüm (start çift halka). 3-state arama (536870912 aday, 0 bulundu) C ile, brute force python ile. -->
   </div>
   <div class="box box--rule">
@@ -513,7 +513,7 @@
     <div class="w-nfa-fewest-figs">
       <div><div class="w-nfa-fewest-fig" data-fig="p23b-key"></div><p>Repodaki çözüm: 7 state</p></div>
     </div>
-    <p><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/2023-midterm-solutions.pdf">Orijinal soru ve öğrenci çözümü (2023)</a></p>
+    <p><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/archive/2023-midterm-solutions.pdf">Orijinal soru ve öğrenci çözümü (2023)</a></p>
     <!-- Kaynak: exams/2023-midterm-solutions.pdf s.1 P2(b): soru metni ve el yazısı 7-state çözüm (q0 0,1 döngüsü; 0→u1, u1 0→u2, u2 1→F; u1 1→M; 1→d1, d1 0→M, d1 1→d2, d2 0→F; M 0,1→F; M ve F accept). Anahtar ve 5-state cevap uzunluk 12'ye kadar python ile doğru; fooling set v/claims.py'de. exams/README.md bu soruyu "≥ one 1 and last three have one or two 0s" diye özetliyor. -->
   </div>
   <div class="box box--rule">

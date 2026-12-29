@@ -265,38 +265,8 @@
 <section class="lsec" id="past-paper" data-min="6">
   <h2>Çıkmış sorularda aynı yapıyı bul</h2>
   <p>İlk kâğıt, köşegen ispatında $D$'yi kendi girdisi olarak kullanma adımını soruyor. İkinci kâğıt bir grafikten CLIQUE örneği istiyor. Bu kez kaynak 3SAT yerine VERTEX-COVER.</p>
-  <div class="box box--exam" data-exam="cse435-final-2020-p1c">
-    <span class="box__label">2020 Güz · CSE 435 · P1(c)</span>
-    <figure class="final-paper">
-      <a href="exam-papers/2020-final-p1c.webp" aria-label="P1(c) görselini tam boy aç"><img src="exam-papers/2020-final-p1c.webp" width="1770" height="124" loading="lazy" alt="Akdeniz Üniversitesi CSE 435 finali P1(c). A_TM'nin karar verilemezlik ispatı neden A_DFA ve A_CFG için aynı biçimde kurulamaz?" /></a>
-      <figcaption class="src">21 Ocak 2021 tarihli CSE 435 finali, s. 1, P1(c), 5 puan. Kaynak, yerel ders arşivindeki <code>exams/2020-final.pdf</code>. Görseli tam boy açabilirsin. <a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/tree/main/exams">Açık sınav arşivi</a></figcaption>
-    </figure>
-    <p><strong>Görev.</strong> $A_{\rm TM}$ için yapılan köşegen ispatının neden $A_{\rm DFA}$ ve $A_{\rm CFG}$ için aynı şekilde çalışmadığını açıkla.</p>
-    <details class="hint"><summary>İpucunu göster</summary><div><p>$A_{\rm TM}$ için $D(\langle D\rangle)$ yazdığın anı hatırla. Yeni kurduğun $D$ hangi modelde? Varsayılan karar verici hangi modelin kodu üzerine cevap veriyor?</p></div></details>
-    <details class="reveal"><summary>Çözümü göster</summary><div><ol>
-      <li>$A_{\rm DFA}$ için bir karar vericiyi çağırıp sonucu tersine çeviren yeni bir TM kurabilirsin. $A_{\rm DFA}$ karar vericisi ise yalnızca bir <em>DFA</em> ile dizgi çifti hakkında cevap verir. Kurduğun ters çevirici bir TM'dir; $D$'nin davranışını veren bir DFA kodu elde etmiş olmadın.</li>
-      <li>Aynı engel $A_{\rm CFG}$ için de var. Yeni TM'nin kodu, davranışı bir CFG ile verilen bir nesne olarak elde edilmedi. Karar vericiden bu TM'nin kendi kodundaki davranışını söylemesini isteyemezsin.</li>
-      <li>Her iki problem için de duran algoritma kurulabilir. DFA'da girdi sembollerini sonuna kadar izle. CFG'yi CNF'ye dönüştür ve boş olmayan girdi için $2|w|-1$ uzunluğunda sonlu türetmeleri ara. Boş girdiyi ayrıca kontrol et.</li>
-    </ol></div></details>
-  </div>
-  <div class="box box--exam" data-exam="cse436-final-2019-p2">
-    <span class="box__label">2019 Güz · CSE 436 · P2</span>
-    <figure class="final-paper">
-      <a href="exam-papers/2019-final-p2.webp" aria-label="P2 görselini tam boy aç"><img src="exam-papers/2019-final-p2.webp" width="1794" height="460" loading="lazy" alt="Akdeniz Üniversitesi CSE 436 finali P2. VERTEX-COVER ve CLIQUE tanımlanıyor. VERTEX-COVER NP-tam kabul edilerek CLIQUE'un NP-tamlığını kanıtlaman isteniyor." /></a>
-      <figcaption class="src">9 Ocak 2020 tarihli Formal Languages and Automata finali, s. 1, P2, 20 puan. Kâğıtta ders kodu CSE 436. <a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/2019-final.pdf">Tam sınav kâğıdı</a></figcaption>
-    </figure>
-    <p><strong>Görev.</strong> Yönsüz bir grafikte her kenara değen $k$ düğümlük bir kümenin varlığını soran VERTEX-COVER'ın NP-tam olduğunu kullanarak CLIQUE'un NP-tamlığını kanıtla.</p>
-    <details class="hint"><summary>İpucunu göster</summary><div><p>$a-b-c$ yolunda $\{b\}$ bütün kenarlara değer. $\{a,c\}$ arasında asıl grafikte kenar var mı? Grafiğin tümleyeninde ne olur? Yeni hedef boyutu $k$ cinsinden yaz.</p></div></details>
-    <details class="reveal"><summary>Çözümü göster</summary><div>
-      <ol>
-        <li><strong>CLIQUE NP'de.</strong> Sertifika $k$ farklı düğüm. Listelenen her düğüm çiftinin grafikte kenarı olup olmadığını polinom zamanda kontrol et.</li>
-        <li><strong>Dönüşüm.</strong> VERTEX-COVER girdisi $\langle G,k\rangle$ olsun ve $n=|V(G)|$. $0\le k\le n$ için $\langle\overline G,n-k\rangle$ üret. $\overline G$, aynı düğümleri tutar ve farklı iki düğüm arasına tam $G$'de kenar yoksa kenar koyar. Kod bozuksa veya $k$ aralık dışındaysa sabit bir hayır örneği dön. En çok $\binom{n}{2}$ düğüm çifti incelenir.</li>
-        <li><strong>Örtüden kliğe.</strong> $S$, $G$'de $k$ düğümlük bir örtüyse $V\setminus S$ içinde $G$'ye ait hiç kenar yoktur. Böyle bir kenar olsaydı iki ucu da örtünün dışında kalırdı. Dolayısıyla $V\setminus S$, $\overline G$'de bir $(n-k)$-kliktir.</li>
-        <li><strong>Klikten örtüye.</strong> $T$, $\overline G$'de bir $(n-k)$-klikse $T$ içinde $G$'ye ait hiç kenar yoktur. Bu yüzden $G$'deki her kenarın en az bir ucu $V\setminus T$'dedir. $V\setminus T$ istenen $k$ düğümlük örtüdür.</li>
-      </ol>
-      <p>Örnekte $n=3$ ve $k=1$. $b$'yi örtüye aldığında geriye kalan $a$ ve $c$, tümleyen grafikte 2-klik oluşturur. Genel indirgeme $\mathrm{VERTEX\text{-}COVER}\le_p\mathrm{CLIQUE}$ yönündedir. Bilinen NP-tam kaynağın zorluğu CLIQUE'a taşınır, CLIQUE'un NP üyeliği de ispatı tamamlar.</p>
-    </div></details>
-  </div>
+  <div data-exam-ref="cse435-final-2020-p1c"></div>
+  <div data-exam-ref="cse436-final-2019-p2"></div>
 </section>
 
 <section class="lsec" id="last-check" data-min="5">

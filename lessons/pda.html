@@ -254,7 +254,7 @@
       <p>$f$'den çıkan kenar yok: <code>$</code> pop edildikten sonra input kalmışsa branch ölür. "Do not forget that PDAs can be non-deterministic" notunun sebebi ortayı tahmin eden a1 → a2 kenarı.</p>
       <p>Kontrol: bu PDA uzunluk 10'a kadar bütün binary string'lerde dille aynı kararı veriyor (python brute force). <button class="btn btn--sm" data-pda-load="P20a">Simülatöre yükle</button></p>
     </div></details>
-    <p class="src"><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/2020-midterm.pdf">Orijinal soru (2020 vizesi)</a></p>
+    <p class="src"><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/archive/2020-midterm.pdf">Orijinal soru (2020 vizesi)</a></p>
     <!-- Kaynak: exams/2020-midterm.pdf P4(a). Repoda bu sorunun anahtarı yok; çözüm bu ders için yazıldı ve brute force ile doğrulandı. -->
   </div>
   <div class="box box--trap">
@@ -315,7 +315,7 @@
       <p><strong>Başka bir doğru cevap.</strong> Hocanın sitesindeki PDA builder'da aynı dil üç state'le çözülmüş ve yanına "no bottom marker needed: leftover X is fine when we accept by final state" notu düşülmüş: <code>q1</code>'de <code>a,ε→X</code>, <code>ε,ε→ε</code> ile <code>q2</code>'ye, <code>q2</code>'de <code>b,X→ε</code>, <code>ε,ε→ε</code> ile <code>q3</code>'e, <code>q3</code>'te <code>c,X→ε</code>; accept state <code>q3</code>. Artan X'ler sorun değil çünkü accept final state ile. İkisi de brute force'ta doğru çıkıyor. Sınavda tahtadaki altı state'li sürümü yaz: her fazı açıkça gösteriyor, hocanın "obviously correct" dediği bu.</p>
       <p>Kontrol: iki PDA da uzunluk 8'e kadar bütün $\{a,b,c\}$ string'lerinde dille aynı kararı veriyor. <button class="btn btn--sm" data-pda-load="P24">Simülatöre yükle</button> <button class="btn btn--sm" data-pda-load="P24site">3 state'li sürümü yükle</button></p>
     </div></details>
-    <p class="src"><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/2024-midterm.pdf">Orijinal soru (2024 vizesi)</a></p>
+    <p class="src"><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/archive/2024-midterm.pdf">Orijinal soru (2024 vizesi)</a></p>
     <!-- Kaynak: exams/2024-midterm.pdf P4 · board pdf s.4 (6 state'li zincir: ε,ε→$ / a,ε→a / ε,ε→ε / b,a→ε / ε,ε→ε / c,a→ε / ε,ε→ε / ε,a→ε / ε,$→ε) · exams/2024-midterm-solutions.pdf s.3 tablo q1..q6 · hocanın sitesi p4a preset'i. İkisi de python ile uzunluk 8'e kadar doğrulandı. -->
   </div>
   <div class="box box--trap">
@@ -362,7 +362,7 @@
       <p class="src">Not: Repodaki 2019 anahtarı bu PDA'yı aynen çiziyor ama son kenara <code>ε,ε→ε</code> yazmış. O zaman stack'te x kalmışken de accept edilir: anahtarın PDA'sı $i + j \ge k + m$ dilini tanıyor. <code>a</code> ve <code>abc</code> kabul ediliyor ama dilde değil. Doğrusu <code>ε,$→ε</code> (hocanın üçüncü hatasının akrabası). Aynı anahtarın CFG'si de yanlış (<code>bacd</code> türetiyor); o kısım CFG dersinde.</p>
       <p>Kontrol: düzeltilmiş PDA uzunluk 7'ye kadar bütün $\{a,b,c,d\}$ string'lerinde doğru; anahtarınki uzunluk 6'ya kadar 90 string'i yanlışlıkla kabul ediyor. <button class="btn btn--sm" data-pda-load="K19b_fix">Simülatöre yükle</button></p>
     </div></details>
-    <p class="src"><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/2019-midterm-solutions.pdf">Orijinal soru ve anahtar (2019 vizesi, s.2)</a></p>
+    <p class="src"><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/archive/2019-midterm-solutions.pdf">Orijinal soru ve anahtar (2019 vizesi, s.2)</a></p>
     <!-- Kaynak: exams/2019-midterm-solutions.pdf s.2 P4(b) el yazısı PDA (6 state, son kenar ε,ε→ε) ve CFG (S→ASB|ε, A→a|b, B→c|d). Python: anahtar PDA'sı K19b 'a', 'b', 'abc', 'abcd' kabul ediyor; düzeltilmiş hali 0 hata (N=7). -->
   </div>
   <div class="quiz" id="q-hatalar">
@@ -402,7 +402,7 @@
       <p>Başka bir doğru yol: her a için bir X push et, sonra bir X'i 1, 2 ya da 3 b okuyarak pop et. Aynı fikir, nondeterminism pop tarafında.</p>
       <p>Kontrol: hem shorthand'li hem açılmış sürüm uzunluk 10'a kadar bütün $\{a,b\}$ string'lerinde doğru. <button class="btn btn--sm" data-pda-load="P20b">Simülatöre yükle</button> <button class="btn btn--sm" data-pda-load="P20b_full">Açılmış sürümü yükle</button></p>
     </div></details>
-    <p class="src"><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/2020-midterm.pdf">Orijinal soru (2020 vizesi)</a></p>
+    <p class="src"><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/archive/2020-midterm.pdf">Orijinal soru (2020 vizesi)</a></p>
     <!-- Kaynak: exams/2020-midterm.pdf P4(b). Anahtar yok; çözüm bu ders için yazıldı, python ile N=10 doğrulandı. (c) şıkkı {a^m b^n | m divides n} context-free değil; CFL pumping lemma dersinde. -->
   </div>
   <div class="box box--trap">
@@ -445,7 +445,7 @@
       <p class="src">Not: Repodaki 2023 çözümü bir öğrencinin cevabı, resmi anahtar değil. PDA'sı tam olarak bu ve brute force'ta doğru çıkıyor (uzunluk 10'a kadar). Yalnız son state çift daire çizilmemiş; sınavda accept state'i mutlaka işaretle.</p>
       <p>x yerine 0 push etsen de bu dil için brute force hata bulmuyor, ama ayrı sembol okuyana her fazın neyi saydığını hemen gösteriyor. Hocanın "obviously correct" ölçüsü bu. <button class="btn btn--sm" data-pda-load="K23">Simülatöre yükle</button></p>
     </div></details>
-    <p class="src"><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/2023-midterm-solutions.pdf">Orijinal soru ve öğrenci çözümü (2023 vizesi, s.2)</a></p>
+    <p class="src"><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/archive/2023-midterm-solutions.pdf">Orijinal soru ve öğrenci çözümü (2023 vizesi, s.2)</a></p>
     <!-- Kaynak: exams/2023-midterm-solutions.pdf s.2 P4(b) el yazısı PDA (6 state: ε,ε→$ / 0,ε→x / 1,ε→1 0,ε→0 / 1,1→ε 0,0→ε / 1,x→ε / ε,$→ε; accept state işaretsiz). exams/README.md bu soruyu "see paper" diye bırakıyor. Python N=10 0 hata; x yerine 0 kullanan varyant da N=8 0 hata. -->
   </div>
   <div class="box box--exam" data-exam="2019-mid-P4a-pda"><span class="box__label">2019 vizesi P4(a), PDA kısmı · çıkmış soru</span>
@@ -465,7 +465,7 @@
       <p class="src">Not: Repodaki 2019 anahtarının PDA'sında q2 → u3 <code>ε,ε→ε</code> kenarı yok. Bu yüzden sadece uzunluğu 1, 5, 9, … olan string'leri tanıyor; uzunluğu 3, 7, 11, … olanları kaçırıyor. Sorunun kendi örneği <code>0011110</code> (uzunluk 7) ve <code>101</code> bile reddediliyor. Anahtarın CFG'si (S → 0TST0 | 1TST1 | T, T → 0 | 1) aynı boşluğa sahip; S → 0T0 | 1T1 kuralları eklenince düzeliyor.</p>
       <p>Kontrol: düzeltilmiş PDA ve düzeltilmiş CFG uzunluk 10–11'e kadar dille aynı; anahtarın PDA'sı uzunluk 9'a kadar 36 string'i yanlışlıkla reddediyor. <button class="btn btn--sm" data-pda-load="K19a_fix">Simülatöre yükle</button> <button class="btn btn--sm" data-pda-load="K19a">Anahtarın PDA'sını yükle</button></p>
     </div></details>
-    <p class="src"><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/2019-midterm-solutions.pdf">Orijinal soru ve anahtar (2019 vizesi, s.2)</a></p>
+    <p class="src"><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/archive/2019-midterm-solutions.pdf">Orijinal soru ve anahtar (2019 vizesi, s.2)</a></p>
     <!-- Kaynak: exams/2019-midterm-solutions.pdf s.2 P4(a): el yazısı PDA (q2 ↔ üst state: 0,ε→0 1,ε→1 / 0,ε→ε 1,ε→ε; q2→q3: 0,ε→ε 1,ε→ε; q3 ↔ üst state: 0,ε→ε 1,ε→ε / 0,0→ε 1,1→ε; q3→q4: ε,$→ε) ve CFG. Python: anahtar PDA 0011110, 101 reddediyor; düzeltme N=10, CFG düzeltmesi N=11 doğrulandı. -->
   </div>
   <div class="box box--trap">

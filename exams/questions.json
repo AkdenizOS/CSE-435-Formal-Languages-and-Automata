@@ -1,0 +1,150 @@
+{
+ "$schema": "https://raw.githubusercontent.com/AkdenizOS/.github/main/schemas/questions.schema.json",
+ "version": 2,
+ "papers": [
+  {
+   "id": "2018-final-solutions",
+   "title": "2018 final solutions",
+   "exam": "final",
+   "file": "exams/archive/2018-final-solutions.pdf"
+  },
+  {
+   "id": "2019-final",
+   "title": "2019 final",
+   "exam": "final",
+   "file": "exams/archive/2019-final.pdf"
+  },
+  {
+   "id": "2019-midterm-solutions",
+   "title": "2019 midterm solutions",
+   "exam": "vize",
+   "file": "exams/archive/2019-midterm-solutions.pdf"
+  },
+  {
+   "id": "2020-final",
+   "title": "2020 final",
+   "exam": "final",
+   "file": "exams/archive/2020-final.pdf"
+  },
+  {
+   "id": "2020-makeup",
+   "title": "2020 makeup",
+   "exam": "butunleme",
+   "file": "exams/archive/2020-makeup.pdf"
+  },
+  {
+   "id": "2020-midterm",
+   "title": "2020 midterm",
+   "exam": "vize",
+   "file": "exams/archive/2020-midterm.pdf"
+  },
+  {
+   "id": "2021-final",
+   "title": "2021 final",
+   "exam": "final",
+   "file": "exams/archive/2021-final.pdf",
+   "solutionFile": "exams/archive/2021-final-solutions.pdf"
+  },
+  {
+   "id": "2022-final",
+   "title": "2022 final",
+   "exam": "final",
+   "file": "exams/archive/2022-final.pdf"
+  },
+  {
+   "id": "2022-midterm",
+   "title": "2022 midterm",
+   "exam": "vize",
+   "file": "exams/archive/2022-midterm.pdf"
+  },
+  {
+   "id": "2023-midterm-solutions",
+   "title": "2023 midterm solutions",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm-solutions.pdf"
+  },
+  {
+   "id": "2024-midterm",
+   "title": "2024 midterm",
+   "exam": "vize",
+   "file": "exams/archive/2024-midterm.pdf",
+   "solutionFile": "exams/archive/2024-midterm-solutions.pdf"
+  },
+  {
+   "id": "2025-final-solutions",
+   "title": "2025 final solutions",
+   "exam": "final",
+   "file": "exams/archive/2025-final-solutions.pdf"
+  },
+  {
+   "id": "2025-midterm-solutions",
+   "title": "2025 midterm solutions",
+   "exam": "vize",
+   "file": "exams/archive/2025-midterm-solutions.pdf"
+  }
+ ],
+ "questions": [
+  {
+   "id": "cse435-final-2020-p1c",
+   "type": "open",
+   "group": "final-cikmislari",
+   "topics": [
+    "final-review"
+   ],
+   "exam": "final",
+   "label": "2020 Güz · CSE 435 · P1(c) (5 puan)",
+   "number": "P1(c)",
+   "points": 5,
+   "image": "exams/crops/2020-final-p1c.webp",
+   "imageWidth": 1770,
+   "imageHeight": 124,
+   "imageAlt": "Akdeniz Üniversitesi CSE 435 finali P1(c). A_TM'nin karar verilemezlik ispatı neden A_DFA ve A_CFG için aynı biçimde kurulamaz?",
+   "paper": "exams/archive/2020-final.pdf#page=1",
+   "summary": "A_TM köşegen (diagonalization) ispatının neden A_DFA ve A_CFG için aynı şekilde çalışmadığı.",
+   "stemHtml": "<p><strong>Görev.</strong> $A_{\\rm TM}$ için yapılan köşegen ispatının neden $A_{\\rm DFA}$ ve $A_{\\rm CFG}$ için aynı şekilde çalışmadığını açıkla.</p>",
+   "hints": [
+    "$A_{\\rm TM}$ için $D(\\langle D\\rangle)$ yazdığın anı hatırla. Yeni kurduğun $D$ hangi modelde? Varsayılan karar verici hangi modelin kodu üzerine cevap veriyor?"
+   ],
+   "solutionHtml": "<ol><li>$A_{\\rm DFA}$ için bir karar vericiyi çağırıp sonucu tersine çeviren yeni bir TM kurabilirsin; ama $A_{\\rm DFA}$ karar vericisi yalnızca bir <em>DFA</em> kodu üzerinde cevap verir. Kurduğun ters çevirici bir TM'dir, eşdeğer bir DFA kodu elde etmedin.</li><li>Aynı engel $A_{\\rm CFG}$ için de geçerlidir: kurulan TM bir CFG değildir, dolayısıyla karar vericiye kendi kodunu veremezsin.</li><li>Üstelik her iki problem de karar verilebilirdir (DFA'da girdi sonuna kadar izlenir; CFG CNF'ye çevrilip $2|w|-1$ adımlık sonlu türetmeler kontrol edilir).</li></ol>"
+  },
+  {
+   "id": "cse436-final-2019-p2",
+   "type": "open",
+   "group": "final-cikmislari",
+   "topics": [
+    "final-review"
+   ],
+   "exam": "final",
+   "label": "2019 Güz · CSE 436 · P2 (20 puan)",
+   "number": "P2",
+   "points": 20,
+   "image": "exams/crops/2019-final-p2.webp",
+   "imageWidth": 1794,
+   "imageHeight": 460,
+   "imageAlt": "Akdeniz Üniversitesi CSE 436 finali P2. VERTEX-COVER ve CLIQUE tanımlanıyor. VERTEX-COVER NP-tam kabul edilerek CLIQUE'un NP-tamlığını kanıtlaman isteniyor.",
+   "paper": "exams/archive/2019-final.pdf#page=1",
+   "summary": "VERTEX-COVER ≤_p CLIQUE polinom zamanlı indirgeme (tümleyen graf Ḡ, n−k) ve NP üyeliği kanıtı.",
+   "stemHtml": "<p><strong>Görev.</strong> Yönsüz bir grafikte her kenara değen $k$ düğümlük bir kümenin varlığını soran VERTEX-COVER'ın NP-tam olduğunu kullanarak CLIQUE'un NP-tamlığını kanıtla.</p>",
+   "hints": [
+    "$a-b-c$ yolunda $\\{b\\}$ bütün kenarlara değer. $\\{a,c\\}$ arasında asıl grafikte kenar var mı? Grafiğin tümleyeninde ne olur? Yeni hedef boyutu $k$ cinsinden yaz."
+   ],
+   "solutionHtml": "<ol><li><strong>CLIQUE NP'de:</strong> Sertifika $k$ farklı düğüm; her düğüm çiftinin kenar içerdiği polinom zamanda doğrulanır.</li><li><strong>Dönüşüm:</strong> $\\langle G,k\\rangle$ için $n=|V(G)|$ olmak üzere $\\langle\\overline G,n-k\\rangle$ üretilir ($O(n^2)$).</li><li><strong>Örtüden kliğe:</strong> $S$, $G$'de $k$-örtü ise $V\\setminus S$ içinde $G$-kenarı yoktur → $\\overline G$'de $(n-k)$-kliktir.</li><li><strong>Klikten örtüye:</strong> $T$, $\\overline G$'de $(n-k)$-klik ise $T$ içinde $G$-kenarı yoktur → $V\\setminus T$, $G$'de $k$-örtüdür.</li></ol>"
+  }
+ ],
+ "groups": [
+  {
+   "id": "final-cikmislari",
+   "title": "Final Çıkmışları (2019–2020)",
+   "note": "Kırpılmış sınav görselli, ipuçlu ve çözümlü çıkmış sorular",
+   "exam": "final",
+   "primary": true
+  }
+ ],
+ "topics": [
+  {
+   "id": "final-review",
+   "title": "Decidability & NP-Completeness",
+   "lesson": "final-review"
+  }
+ ]
+}

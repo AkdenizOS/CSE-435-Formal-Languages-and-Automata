@@ -1,17 +1,21 @@
 {
+ "$schema": "https://raw.githubusercontent.com/AkdenizOS/.github/main/schemas/course.schema.json",
+ "version": 2,
+ "code": "CSE 435",
+ "slug": "cse-435",
+ "repo": "CSE-435-Formal-Languages-and-Automata",
+ "title": "Formal Languages and Automata",
+ "program": "cse",
+ "year": 4,
  "lead": "Otomatlar ve diller: etkileşimli dersler ve 2018'den beri çıkmış sınavlar.",
- "start": {
-  "title": "İlk dersten başla",
-  "page": "?konu=languages-dfa"
- },
  "parts": [
   {
    "title": "Regular languages",
-   "note": "DFA, NFA, regular expression ve pumping lemma",
-   "exam": "vize",
    "items": [
     {
+     "kind": "lesson",
      "slug": "languages-dfa",
+     "file": "lessons/languages-dfa.html",
      "title": "Alphabet, string, language ve ilk DFA'lar",
      "lecture": "Sipser 0.2, 1.1",
      "min": 59,
@@ -22,7 +26,9 @@
      ]
     },
     {
+     "kind": "lesson",
      "slug": "dfa-design",
+     "file": "lessons/dfa-design.html",
      "title": "DFA tasarım kalıpları: product construction ve mod-k",
      "lecture": "Sipser 1.1",
      "min": 61,
@@ -33,7 +39,9 @@
      ]
     },
     {
+     "kind": "lesson",
      "slug": "nfa-subset",
+     "file": "lessons/nfa-subset.html",
      "title": "NFA, ε-move ve subset construction",
      "lecture": "Sipser 1.2",
      "min": 57,
@@ -43,7 +51,9 @@
      ]
     },
     {
+     "kind": "lesson",
      "slug": "nfa-fewest",
+     "file": "lessons/nfa-fewest.html",
      "title": "En az state'li NFA",
      "lecture": "Sipser 1.2",
      "min": 52,
@@ -54,7 +64,9 @@
      ]
     },
     {
+     "kind": "lesson",
      "slug": "regex-gnfa",
+     "file": "lessons/regex-gnfa.html",
      "title": "Regular expression ↔ NFA ve GNFA",
      "lecture": "Sipser 1.3",
      "min": 57,
@@ -64,7 +76,9 @@
      ]
     },
     {
+     "kind": "lesson",
      "slug": "pumping-regular",
+     "file": "lessons/pumping-regular.html",
      "title": "Pumping lemma ile 'regular değildir' ispatı",
      "lecture": "Sipser 1.4",
      "min": 60,
@@ -74,15 +88,17 @@
       "P3"
      ]
     }
-   ]
+   ],
+   "note": "DFA, NFA, regular expression ve pumping lemma",
+   "exam": "vize"
   },
   {
    "title": "Context-free languages",
-   "note": "CFG, PDA ve CFL pumping lemma",
-   "exam": "vize",
    "items": [
     {
+     "kind": "lesson",
      "slug": "cfg",
+     "file": "lessons/cfg.html",
      "title": "CFG tasarımı, derivation, ambiguity ve CNF",
      "lecture": "Sipser 2.1",
      "min": 60,
@@ -93,7 +109,9 @@
      ]
     },
     {
+     "kind": "lesson",
      "slug": "pda",
+     "file": "lessons/pda.html",
      "title": "Pushdown automata ve CFG ↔ PDA",
      "lecture": "Sipser 2.2",
      "min": 66,
@@ -104,7 +122,9 @@
      ]
     },
     {
+     "kind": "lesson",
      "slug": "pumping-cfl",
+     "file": "lessons/pumping-cfl.html",
      "title": "CFL pumping lemma ile 'context-free değildir' ispatı",
      "lecture": "Sipser 2.3",
      "min": 65,
@@ -114,15 +134,17 @@
       "P5"
      ]
     }
-   ]
+   ],
+   "note": "CFG, PDA ve CFL pumping lemma",
+   "exam": "vize"
   },
   {
    "title": "Vize sınavı",
-   "note": "Vize stratejisi, soru kalıpları ve çıkmış vizeler",
-   "exam": "vize",
    "items": [
     {
+     "kind": "lesson",
      "slug": "midterm-strategy",
+     "file": "lessons/midterm-strategy.html",
      "title": "Dil sınıflandırma ve vize stratejisi",
      "lecture": "Part 1",
      "min": 63,
@@ -132,100 +154,146 @@
      ]
     },
     {
-     "title": "Soru kalıpları ve hazırlık",
-     "file": "exams/README.md"
+     "kind": "note",
+     "file": "exams/README.md",
+     "title": "Soru kalıpları ve hazırlık"
     },
     {
-     "title": "Vize 2025 çözümleri",
-     "file": "exams/2025-midterm-solutions.pdf"
+     "kind": "file",
+     "file": "exams/archive/2025-midterm-solutions.pdf",
+     "title": "Vize 2025 çözümleri"
     },
     {
-     "title": "Vize 2024",
-     "file": "exams/2024-midterm.pdf"
+     "kind": "file",
+     "file": "exams/archive/2024-midterm.pdf",
+     "title": "Vize 2024"
     },
     {
-     "title": "Vize 2024 çözümleri",
-     "file": "exams/2024-midterm-solutions-typed.pdf"
+     "kind": "file",
+     "file": "exams/archive/2024-midterm-solutions-typed.pdf",
+     "title": "Vize 2024 çözümleri"
     },
     {
-     "title": "Vize 2023 çözümleri",
-     "file": "exams/2023-midterm-solutions.pdf"
+     "kind": "file",
+     "file": "exams/archive/2023-midterm-solutions.pdf",
+     "title": "Vize 2023 çözümleri"
     },
     {
-     "title": "Vize 2022",
-     "file": "exams/2022-midterm.pdf"
+     "kind": "file",
+     "file": "exams/archive/2022-midterm.pdf",
+     "title": "Vize 2022"
     },
     {
-     "title": "Vize 2020",
-     "file": "exams/2020-midterm.pdf"
+     "kind": "file",
+     "file": "exams/archive/2020-midterm.pdf",
+     "title": "Vize 2020"
     },
     {
-     "title": "Vize 2019 çözümleri",
-     "file": "exams/2019-midterm-solutions.pdf"
+     "kind": "file",
+     "file": "exams/archive/2019-midterm-solutions.pdf",
+     "title": "Vize 2019 çözümleri"
     }
-   ]
+   ],
+   "note": "Vize stratejisi, soru kalıpları ve çıkmış vizeler",
+   "exam": "vize"
   },
   {
    "title": "Final sınavı",
-   "note": "Çalışma dersi, soru seti ve çıkmış finaller",
-   "exam": "final",
    "items": [
     {
+     "kind": "lesson",
      "slug": "final-review",
+     "file": "lessons/final-review.html",
      "title": "Final çalışma dersi",
      "lecture": "Final",
      "min": 61,
      "desc": "Dil sınıfını bağlamdan çıkar, makineyi kur veya kanıtı adım adım yaz."
     },
     {
-     "title": "Final ders notları",
-     "file": "resources/final-study/CSE-435-Final-Ders-Notlari.pdf"
+     "kind": "file",
+     "file": "resources/final-study/CSE-435-Final-Ders-Notlari.pdf",
+     "title": "Final ders notları"
     },
     {
-     "title": "Çalışma rehberi",
-     "file": "resources/final-study/practice/1_Rehber.pdf"
+     "kind": "file",
+     "file": "resources/final-study/practice/1_Rehber.pdf",
+     "title": "Çalışma rehberi"
     },
     {
-     "title": "Soru seti",
-     "file": "resources/final-study/practice/2_Soru_Seti.pdf"
+     "kind": "file",
+     "file": "resources/final-study/practice/2_Soru_Seti.pdf",
+     "title": "Soru seti"
     },
     {
-     "title": "Özet kâğıdı",
-     "file": "resources/final-study/practice/3_Cheat_Sheet.pdf"
+     "kind": "file",
+     "file": "resources/final-study/practice/3_Cheat_Sheet.pdf",
+     "title": "Özet kâğıdı"
     },
     {
-     "title": "Final 2025 çözümleri",
-     "file": "exams/2025-final-solutions.pdf"
+     "kind": "file",
+     "file": "exams/archive/2025-final-solutions.pdf",
+     "title": "Final 2025 çözümleri"
     },
     {
-     "title": "Final 2022",
-     "file": "exams/2022-final.pdf"
+     "kind": "file",
+     "file": "exams/archive/2022-final.pdf",
+     "title": "Final 2022"
     },
     {
-     "title": "Final 2021",
-     "file": "exams/2021-final.pdf"
+     "kind": "file",
+     "file": "exams/archive/2021-final.pdf",
+     "title": "Final 2021"
     },
     {
-     "title": "Final 2021 çözümleri",
-     "file": "exams/2021-final-solutions.pdf"
+     "kind": "file",
+     "file": "exams/archive/2021-final-solutions.pdf",
+     "title": "Final 2021 çözümleri"
     },
     {
-     "title": "Final 2020",
-     "file": "exams/2020-final.pdf"
+     "kind": "file",
+     "file": "exams/archive/2020-final.pdf",
+     "title": "Final 2020"
     },
     {
-     "title": "Bütünleme 2020",
-     "file": "exams/2020-makeup.pdf"
+     "kind": "file",
+     "file": "exams/archive/2020-makeup.pdf",
+     "title": "Bütünleme 2020"
     },
     {
-     "title": "Final 2019",
-     "file": "exams/2019-final.pdf"
+     "kind": "file",
+     "file": "exams/archive/2019-final.pdf",
+     "title": "Final 2019"
     },
     {
-     "title": "Final 2018 çözümleri",
-     "file": "exams/2018-final-solutions.pdf"
+     "kind": "file",
+     "file": "exams/archive/2018-final-solutions.pdf",
+     "title": "Final 2018 çözümleri"
+    }
+   ],
+   "note": "Çalışma dersi, soru seti ve çıkmış finaller",
+   "exam": "final"
+  },
+  {
+   "id": "sinav-arsivi",
+   "title": "Sınav arşivi & çıkmışlar",
+   "note": "Kırpılmış çıkmış sorular ve ham sınav PDF arşivi",
+   "items": [
+    {
+     "kind": "questions",
+     "title": "Soru bankası ve sınav arşivi"
+    },
+    {
+     "kind": "questions",
+     "title": "Final Çıkmışları (2019–2020)",
+     "hash": "final-cikmislari",
+     "count": 2
     }
    ]
   }
- ]
+ ],
+ "start": {
+  "title": "İlk dersten başla",
+  "page": "?konu=languages-dfa"
+ },
+ "questions": "exams/questions.json"
 }

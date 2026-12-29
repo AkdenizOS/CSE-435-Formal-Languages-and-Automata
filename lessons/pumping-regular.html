@@ -342,7 +342,7 @@
       <p class="src">Not: Repodaki çözüm (bir öğrencinin cevabı) aynı $s$'yi seçip doğru yönde ilerliyor ama son adımda sadece "$s'$ doesn't fit into the pattern $ww^Rw$" diyor. Neden uymadığını göstermiyor; yukarıdaki önek/sonek karşılaştırması o boşluğu dolduruyor. Ayrıca "$\forall s$ with $|s| \ge p$" yazmış, "$s \in Y$" kısmını atlamış.</p>
       <p>Kontrol: iki $s$ seçimi de python ile $p = 1..8$ için bütün split'lerde $i = 0$ ile dışarı çıkıyor.</p>
     </div></details>
-    <p><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/2023-midterm-solutions.pdf" target="_blank" rel="noopener">Orijinal soru ve öğrenci çözümü (s.2)</a></p>
+    <p><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/archive/2023-midterm-solutions.pdf" target="_blank" rel="noopener">Orijinal soru ve öğrenci çözümü (s.2)</a></p>
     <!-- Kaynak: exams/2023-midterm-solutions.pdf s.2 (el yazısı, s = 0^p 1^p 1^p 0^p 0^p 1^p, x = 0^m, y = 0^k, pump down). Önek/sonek formülleri python ile p ≤ 11 için doğrulandı. -->
   </div>
   <div class="box box--exam" data-exam="sipser-1.29b"><span class="box__label">Sipser Exercise 1.29(b) · kitap alıştırması</span>
@@ -393,7 +393,7 @@
       <p>Hoca tahtada $|y|$ için de $k$ harfini kullandı ($y = 0^k$). Dilin içinde de bir $k$ olduğu için burada $j$ yazdık; sınavda karışıklık çıkarmayacak bir harf seç.</p>
       <p>Kontrol: python ile $p = 1..8$, bütün split'ler $i = 0$ ile dışarı.</p>
     </div></details>
-    <p><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/2024-midterm.pdf" target="_blank" rel="noopener">Orijinal soru (2024 vizesi)</a></p>
+    <p><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/archive/2024-midterm.pdf" target="_blank" rel="noopener">Orijinal soru (2024 vizesi)</a></p>
     <!-- Kaynak: exams/2024-midterm.pdf P3 · board pdf s.3 (hocanın ispatı: "Proof. Assume that L is regular. So, by PL for RL, ∃p∈Z+ s.t. ∀s∈L with |s|≥p … Now let s = 0^{p+2}1^{p+1}0^p. To satisfy cond 2 and 3, y = 0^k k≥1 lies in the first 0 sequence. But when we pump down, s' = 0^{p+2-k}1^{p+1}0^p ∉ L since p+2-k ≤ p+1. So L is not reg. QED.") · exams/2024-midterm-solutions.pdf s.2. Anahtar doğru. -->
   </div>
   <h3>Kâğıda sırayla yaz</h3>
@@ -466,7 +466,7 @@
       <p><strong>Neden pump up olmaz:</strong> $1^{p+j}01^p$ dilde ($k = p + j$ al). Split gezgininde "sadece pump up" kutusunu işaretleyip dene.</p>
       <p>Bu soru Sipser Problem 1.49(b) ile aynı. Kontrol: python ile $p = 1..8$, bütün split'ler $i = 0$ ile dışarı.</p>
     </div></details>
-    <p><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/2020-midterm.pdf" target="_blank" rel="noopener">Orijinal soru (2020 vizesi)</a></p>
+    <p><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/archive/2020-midterm.pdf" target="_blank" rel="noopener">Orijinal soru (2020 vizesi)</a></p>
     <!-- Kaynak: exams/2020-midterm.pdf P3(c), anahtar yok · Sipser Problem 1.49(b) (PDF s.113). -->
   </div>
   <div class="box box--exam" data-exam="sipser-1.46a"><span class="box__label">Sipser Problem 1.46(a) · kitap alıştırması</span>
@@ -523,7 +523,7 @@
       <p>Anahtar doğru. Tek fark: şartları "2. $|xy| \le p$, 3. $|y| \ge 1$" sırasıyla yazmış; sen Sipser'in sırasını kullan. Bu soru Sipser Problem 1.47'nin aynısı.</p>
       <p>Kontrol: python ile $p = 1..8$ ($i = 2$) ve $p! $ yolu için $p = 1..5$ bütün split'ler dışarı; pump down ise işe yaramıyor.</p>
     </div></details>
-    <p><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/2019-midterm-solutions.pdf" target="_blank" rel="noopener">Orijinal soru ve çözüm (s.1)</a></p>
+    <p><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/archive/2019-midterm-solutions.pdf" target="_blank" rel="noopener">Orijinal soru ve çözüm (s.1)</a></p>
     <!-- Kaynak: exams/2019-midterm-solutions.pdf s.1 P3 (el yazısı çözüm ve p! notu) · Sipser Problem 1.47 (PDF s.113). -->
   </div>
   <div class="quiz" id="q-sayilar">
@@ -558,7 +558,7 @@
       <p><em>Proof (pumping lemma, Sipser'in ikinci yolu).</em> Let $s = 0^p1^{p+p!} \in L$, $|s| \ge p$. By conditions 2 and 3, $y = 0^b$, $1 \le b \le p$. Since $b \mid p!$, take $i = 1 + p!/b$: $xy^iz = 0^{p+p!}1^{p+p!}$, which has $m = n$, so it is not in $L$. Contradiction. ∎</p>
       <p>Kontrol: $\overline{L} \cap 0^*1^* = 0^n1^n$ eşitliği python ile uzunluk 10'a kadar, $p!$ yolu $p = 1..5$ için bütün split'lerde doğrulandı. Bu soru Sipser Problem 1.46(b) ile aynı.</p>
     </div></details>
-    <p><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/2020-midterm.pdf" target="_blank" rel="noopener">Orijinal soru (2020 vizesi)</a></p>
+    <p><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/archive/2020-midterm.pdf" target="_blank" rel="noopener">Orijinal soru (2020 vizesi)</a></p>
     <!-- Kaynak: exams/2020-midterm.pdf P3(b), anahtar yok · Sipser Problem 1.46(b) seçili çözümü (PDF s.122). -->
   </div>
   <div class="box box--exam" data-exam="sipser-1.46c"><span class="box__label">Sipser Problem 1.46(c) · kitap alıştırması</span>
@@ -599,7 +599,7 @@
       <p><strong>Neden pumping lemma tutmaz:</strong> dil sonlu olduğu için rakip $p = 101$ seçer; dilde uzunluğu en az 101 olan string yok, seçecek $s$ kalmaz.</p>
       <p>$k + m + n = 100$ "sayma" gibi duruyor, ama sayaç 100'de duruyor: sınırlı sayma, sonlu sayıda state demek. Kontrol: python ile üçlü sayısı 5151.</p>
     </div></details>
-    <p><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/2020-midterm.pdf" target="_blank" rel="noopener">Orijinal soru (2020 vizesi)</a></p>
+    <p><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/archive/2020-midterm.pdf" target="_blank" rel="noopener">Orijinal soru (2020 vizesi)</a></p>
     <!-- Kaynak: exams/2020-midterm.pdf P3(a), anahtar yok. -->
   </div>
   <div class="box box--exam" data-exam="sipser-1.30"><span class="box__label">Sipser Exercise 1.30 · kitap alıştırması</span>

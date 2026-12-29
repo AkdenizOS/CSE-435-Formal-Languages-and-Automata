@@ -218,7 +218,7 @@
       <p>3 state'li cevap: start state $q_1$ aynı zamanda accept; $q_1 \xrightarrow{1} q_1$, $q_1 \xrightarrow{0} q_2 \xrightarrow{0} q_3 \xrightarrow{1} q_1$. $q_3$'ten 1 ile $q_1$'e dönünce ek 1'ler $q_1$'deki loop'ta okunur. Bu makine ifadeyle uzunluk 12'ye kadar bütün string'lerde aynı cevabı veriyor. En az state'li NFA kurma yöntemleri <a href="nfa-fewest.html">En az state'li NFA</a> dersinde.</p>
       <div class="w-regex-gnfa-fig" data-fig="p2b3"></div>
     </div></details>
-    <p><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/2020-midterm.pdf" target="_blank" rel="noopener">Orijinal soru (2020-midterm.pdf)</a></p>
+    <p><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/archive/2020-midterm.pdf" target="_blank" rel="noopener">Orijinal soru (2020-midterm.pdf)</a></p>
     <!-- Kaynak: exams/2020-midterm.pdf P2(b). Anahtar yok. Okuma, 13 state sayısı ve 3 state'li NFA python ve JS motoruyla uzunluk 12'ye kadar kontrol edildi. -->
   </div>
 
@@ -657,7 +657,7 @@
       <p><strong>Kontrol:</strong> ε (1 start ve accept) ve $aba$ ($1 \to 2 \to 3 \to 1$) kabul edilmeli; ikisi de ifadede var. $a$ (2'de biter) yok. İfade, makineyle uzunluk 10'a kadar bütün string'lerde aynı cevabı veriyor.</p>
     </div></details>
     <p class="src">Not: Repodaki çözüm (2019-midterm-solutions.pdf, s.1) "remove 3" adımında $1 \to A$ ok'unun eski etiketini unutuyor. 1 bir accept state olduğu için $R_4 = \varepsilon$ ve doğru etiket $(a+b)a^*b(ba^*b)^* \cup \varepsilon$; anahtar sadece $(a+b)a^*b(ba^*b)^*$ yazıyor. Bu yüzden anahtarın son cevabı $((a+b)a^*b(ba^*b)^*a)^*(a+b)a^*b(ba^*b)^*$ ε'u ve 1'de biten bütün string'leri kaçırıyor: $aba$, $bba$, $aaba$, … (uzunluk 6'ya kadar 19 string). Fazladan kabul ettiği string yok. Doğru cevap yukarıda, sonunda $\cup\, \varepsilon$ var.</p>
-    <p><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/2019-midterm-solutions.pdf" target="_blank" rel="noopener">Orijinal soru ve el yazısı çözüm (2019-midterm-solutions.pdf)</a></p>
+    <p><a href="https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/archive/2019-midterm-solutions.pdf" target="_blank" rel="noopener">Orijinal soru ve el yazısı çözüm (2019-midterm-solutions.pdf)</a></p>
     <!-- Kaynak: exams/2019-midterm-solutions.pdf s.1 P2 (taranmış, sadece görüntü). Makine Sipser Exercise 1.21(b) ile aynı. Anahtarın ara adımları (remove 2: 1→2→3 (a+b)a*b, 3→2→3 ba*b; remove 3; remove 1) okunup motorla yeniden üretildi; fark python ile bulundu. -->
   </div>
   <p>Stepper'da "2019 vizesi P2" hazırını seç, sırayı <code>2,3,1</code> bırak ve adımları anahtarla karşılaştır. Sonra sırayı <code>3,2,1</code> yap: daha kısa bir cevap çıkar, $((a \cup b)(bb \cup a)^*ba)^*((a \cup b)(bb \cup a)^*b \cup \varepsilon)$.</p>
